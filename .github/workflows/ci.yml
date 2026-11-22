@@ -76,9 +76,28 @@ jobs:
         run: uv sync --locked --project ci-repo
         shell: bash
 
-      - name: Lint all DataForge packs with KDataForge Linter
+      - name: Checkout canonical KDataForge validator
+        uses: actions/checkout@v4
+        with:
+          repository: Satisfactory-KMods/kdataforge-tools
+          ref: feat/kdataforge-authoring-qol
+          path: .ci/kdataforge-tools
+          persist-credentials: false
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: .ci/kdataforge-tools
+          save-if: ${{ github.event_name != 'pull_request_target' }}
+
+      - name: Build kdf CLI
+        run: cargo build --manifest-path .ci/kdataforge-tools/Cargo.toml --locked --release --bin kdf
+        shell: bash
+
+      - name: Lint all DataForge packs with kdf
         run: >-
-          uv run --project ci-repo --locked kdataforge-linter lint "$SOURCE/DataForge"
+          .ci/kdataforge-tools/target/release/kdf lint "$SOURCE/DataForge"
           --schema-dir ci-repo/ci/schemas
           --allow-schema-override
           --format github

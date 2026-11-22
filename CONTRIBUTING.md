@@ -5,10 +5,11 @@
 3. Add `pack.yml` with a concise player-facing `description`. Use
    `contributer: <your-github-login>` or a list of co-maintainers. CI includes the description on
    Patchwork's ficsit.app page.
-4. Run the local lint command:
+4. Validate packs with the canonical Rust `kdf` CLI from `Satisfactory-KMods/kdataforge-tools`
+   (`.kdf-editor.toml` configures `ci/schemas` and schema override automatically):
 
    ```text
-   uv run --locked kdataforge-linter lint DataForge --schema-dir ci/schemas --allow-schema-override
+   kdf lint DataForge --format github
    ```
 
 5. Add optional player-facing release notes below `## Changelog` in the pull-request description.

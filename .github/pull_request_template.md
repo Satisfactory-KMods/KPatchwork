@@ -17,4 +17,4 @@ Leave this section empty when no custom release note is needed.
 
 ## Validation
 
-- [ ] `uv run Lint/lint_packs.py`
+- [ ] `kdf lint DataForge`

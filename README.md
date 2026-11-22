@@ -39,14 +39,16 @@ To add or update a pack:
 3. Put the actual data changes in focused YAML files next to `pack.yml`.
 4. Explain which mod combination the pack supports.
 5. Add optional player-facing release notes below `## Changelog` in the pull-request description.
-6. Run the repository lint before opening the pull request:
+6. Run the repository lint before opening the pull request using the canonical Rust `kdf` CLI
+   from [kdataforge-tools](https://github.com/Satisfactory-KMods/kdataforge-tools):
 
 ```text
-uv run --locked python -m kdataforge_linter lint DataForge --schema-dir ci/schemas --allow-schema-override
+kdf lint DataForge --format github
 ```
 
-CI uses the official KDataForge Linter version pinned in `uv.lock`. The repository-local
-`ci/schemas/pack.schema.yml` extends its strict pack schema with the required player-facing
+CI builds and runs `kdf lint` from `Satisfactory-KMods/kdataforge-tools`. `.kdf-editor.toml`
+configures `ci/schemas` with schema override enabled; the repository-local
+`ci/schemas/pack.schema.yml` extends the pack schema with the required player-facing
 `description` used to generate the mod page.
 
 Keep the existing property-operation list syntax in KPatchwork packs:

@@ -5,9 +5,6 @@ patches:
     properties:
       - path: mDisplayName
         value: "Adv. Fluid Processing"
-      - path: mUnlocks
-        op: remove_at
-        index: 0
       - path: mCost
         value:
           - ItemClass: "/Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C"

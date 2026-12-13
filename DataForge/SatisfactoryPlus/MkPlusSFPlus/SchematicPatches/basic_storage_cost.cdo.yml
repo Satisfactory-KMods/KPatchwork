@@ -5,6 +5,3 @@ patches:
     properties:
       - path: mDisplayName
         value: "Basic Storage Augmentation"
-      - path: mUnlocks
-        op: remove_at
-        index: 0

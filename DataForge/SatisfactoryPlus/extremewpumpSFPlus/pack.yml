@@ -1,0 +1,15 @@
+ref: extremewpumpSFPlus
+name: Extreme Water Pump SatisfactoryPlus Patch
+version: 1.0.0
+description: >-
+  Unlock the four-outlet water pump with Pipeline Engineering Mk. 3.
+  It costs the materials for four standard pumps plus ten heavy modular frames.
+contributer: Kyri123
+enabled: true
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - extremewpump
+  modVersion:
+    SatisfactoryPlus: ">=2026.4.826"
+    extremewpump: "^2.1.6"

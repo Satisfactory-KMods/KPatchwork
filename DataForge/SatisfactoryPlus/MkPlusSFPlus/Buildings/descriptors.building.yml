@@ -1,0 +1,102 @@
+type: building
+buildings:
+  - id: Desc_CrusherMk2
+    parent: /KLib/Assets/Buildings/Crusher/BuildDesc_Crusher.BuildDesc_Crusher_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_CrusherMk2
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_MineralExtra.BSC_MineralExtra_C
+  - id: Desc_CrusherMk3
+    parent: /KLib/Assets/Buildings/Crusher/BuildDesc_Crusher.BuildDesc_Crusher_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_CrusherMk3
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_MineralExtra.BSC_MineralExtra_C
+  - id: Desc_SorterMk2
+    parent: /KLib/Assets/Buildings/Sorter/BuildDesc_Sorter.BuildDesc_Sorter_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_SorterMk2
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_MineralExtra.BSC_MineralExtra_C
+      mMenuPriority: 1.0
+  - id: Desc_SorterMk3
+    parent: /KLib/Assets/Buildings/Sorter/BuildDesc_Sorter.BuildDesc_Sorter_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_SorterMk3
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_MineralExtra.BSC_MineralExtra_C
+      mMenuPriority: 1.0
+  - id: Desc_FlexibleBlastFurnaceSmelterMk2
+    parent: /KLib/Assets/Buildings/FlexibleBlastFurnace/BuildDesc_FlexibleBlastFurnaceSmelter.BuildDesc_FlexibleBlastFurnaceSmelter_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_FlexibleBlastFurnaceSmelterMk2
+      mMenuPriority: 2.0
+  - id: Desc_FlexibleBlastFurnaceSmelterMk3
+    parent: /KLib/Assets/Buildings/FlexibleBlastFurnace/BuildDesc_FlexibleBlastFurnaceSmelter.BuildDesc_FlexibleBlastFurnaceSmelter_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_FlexibleBlastFurnaceSmelterMk3
+      mMenuPriority: 2.0
+  - id: Desc_SoldifierAndCoolerMk2
+    parent: /KLib/Assets/Buildings/SoldifierAndCooler/BuildDesc_SoldifierAndCooler.BuildDesc_SoldifierAndCooler_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_SoldiferAndCoolerMk2
+      mMenuPriority: 3.0
+  - id: Desc_SoldifierAndCoolerMk3
+    parent: /KLib/Assets/Buildings/SoldifierAndCooler/BuildDesc_SoldifierAndCooler.BuildDesc_SoldifierAndCooler_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_SoldiferAndCoolerMk3
+      mMenuPriority: 3.0
+  - id: Desc_ChemReactorMk2
+    parent: /KLib/Assets/Buildings/ChemReactor/Desc_ChemReactor.Desc_ChemReactor_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_ChemReactorMk2
+      mMenuPriority: 5.0
+  - id: Desc_ChemReactorMk3
+    parent: /KLib/Assets/Buildings/ChemReactor/Desc_ChemReactor.Desc_ChemReactor_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_ChemReactorMk3
+      mMenuPriority: 5.0
+  - id: Desc_BioWaterExtractor_SF_Mk2
+    parent: /KLib/Assets/Buildings/BioWaterExtractor/BuildDesc_BioWaterExtractor_SF+.BuildDesc_BioWaterExtractor_SF+_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_BioWaterExtractor_SF_Mk2
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_FluidExtra.BSC_FluidExtra_C
+      mGameplayTags:
+        $op: append_unique
+        value:
+          - KMods.Scanner.Extractor.Allowed
+  - id: Desc_OreWascherMk2
+    parent: /KLib/Assets/Buildings/OreWasher/BuildDesc_OreWascher.BuildDesc_OreWascher_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_OreWascherMk2
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_MineralExtra.BSC_MineralExtra_C
+      mMenuPriority: 3.0
+  - id: Desc_OreWascherMk3
+    parent: /KLib/Assets/Buildings/OreWasher/BuildDesc_OreWascher.BuildDesc_OreWascher_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_OreWascherMk3
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_MineralExtra.BSC_MineralExtra_C
+      mMenuPriority: 3.0
+  - id: Desc_AB_FluidPackerMk2
+    parent: /AB_FluidExtras/FluidPacker/Desc_AB_FluidPacker.Desc_AB_FluidPacker_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_AB_FluidPackerMk2
+      mMenuPriority: 6.0
+  - id: Desc_AB_FluidPackerMk3
+    parent: /AB_FluidExtras/FluidPacker/Desc_AB_FluidPacker.Desc_AB_FluidPacker_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_AB_FluidPackerMk3
+      mMenuPriority: 6.0
+  - id: Desc_AB_MiniExMk2
+    parent: /AB_FluidExtras/MiniExtractor/Desc_AB_MiniExtractor.Desc_AB_MiniExtractor_C
+    properties:
+      mBuildableClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_AB_MiniExMk2
+      mSubCategories:
+        - /KLib/Assets/Categorys/SubBuildingCat/BSC_FluidExtra.BSC_FluidExtra_C
+      mGameplayTags:
+        $op: append_unique
+        value:
+          - KMods.Scanner.Extractor.Allowed

@@ -1,0 +1,11 @@
+type: cdo
+patches:
+  - target:
+      - /ModularStations/Buildables/Gantries-Standard/Recipe_GantryFreight.Recipe_GantryFreight_C
+      - /ModularStations/Buildables/Gantries-Standard/Recipe_GantryFluid.Recipe_GantryFluid_C
+      - /ModularStations/Buildables/Gantries-StationStyle/Recipe_GantryStation.Recipe_GantryStation_C
+    properties:
+      - path: mIngredients
+        value:
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C, Amount: 15 }
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C, Amount: 25 }

@@ -13,6 +13,42 @@ Current packs, required mods, versions, maintainers, and affected content appear
 [ficsit.app mod page](https://ficsit.app/mod/KPatchwork). Satisfactory Mod Manager installs
 KDataForge with Patchwork.
 
+## Industrial Evolution and existing factories
+
+The full Industrial Evolution pack adds 16 upgraded machines through MAM research. It requires
+Industrial Evolution 1.6.6 or later in the 1.x series, MkPlusLibs 1.3.10 or later in the 1.x
+series, Satisfactory Plus, KLib and AB_FluidExtras. Use matching builds of Patchwork,
+Satisfactory Plus and KDataForge on the host and all clients.
+
+Keep a separate backup before switching from the standalone MkPlusSFPlus patch. The built-in
+pack stays inactive while that patch is installed. Remove only the standalone patch and keep
+Industrial Evolution and its dependencies. Test a copy of the world before replacing a save.
+Check the machines, stored contents, connected belts and pipes, upgrades and blueprints.
+The migration covers the old building, descriptor, recipe and hologram classes. It does not
+redirect the old plugin as a whole.
+
+## Using SatisfactoryPlus with designers and stations
+
+With SatisfactoryPlus 2026.4.826 or later, install Patchwork and the base mods you use.
+Progressive Blueprinters requires version 1.5.0 or later in the 1.x series. Modular Stations
+requires 2.0.7 or later in the 2.x series. Each integration works independently.
+
+Back up your save before switching. Keep the base mods installed and remove the standalone
+ProgPrintersSFPlus and ModularStationsSFPlus patches before loading the save. Patchwork
+already includes both packs under those names. Installing a second copy can cause one
+of the packs to be skipped.
+
+## SatisfactoryPlus meters, building parts and water pumps
+
+With SatisfactoryPlus 2026.4.826 or later, install any of these base mods alongside Patchwork.
+Each row works independently.
+
+| Base mod | When you can build it |
+| --- | --- |
+| Throughput Counter and Limiter (1.8.0 or later in 1.x) | Buy the belt counter in Tier 2 with bronze plates, tinned wire and cable. The pipe meter comes with Factory Infrastructure Mk.2 in Tier 4. |
+| Architecture + 01 (3.0.5 or later in 3.x, with JeanMichelCommonlib 3.0.3) | Buy the first set in Tier 1 with concrete, iron sheets and glass. Grip metal floors follow with Basic Steel Production and asphalt floors with Oil Processing. |
+| Extreme Water Pump (2.1.6 or later in 2.x) | Pipeline Engineering Mk. 3 unlocks the four-outlet pump without a second purchase. |
+
 ## Contribute a compatibility pack
 
 Development happens in the public [KPatchwork repository](https://github.com/Satisfactory-KMods/KPatchwork).

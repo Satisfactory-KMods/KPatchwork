@@ -5,7 +5,7 @@ patches:
       - path: mTechTier
         value: 5
       - path: mSchematicDependencies
-        op: clear
+        value: []
       - path: mCost
         value:
           - ItemClass: "/Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C"
@@ -16,5 +16,3 @@ patches:
             amount: 1000
           - ItemClass: "/Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C"
             amount: 4000
-
-      

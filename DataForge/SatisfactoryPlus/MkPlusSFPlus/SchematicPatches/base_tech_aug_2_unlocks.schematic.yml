@@ -6,4 +6,4 @@ schematics:
       - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
         properties:
           - path: mRecipes
-            value: [/MkPlusSFPlus/Buildings/Sorter/Recipe_SorterMk2.Recipe_SorterMk2_C]
+            value: [/KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_SorterMk2]

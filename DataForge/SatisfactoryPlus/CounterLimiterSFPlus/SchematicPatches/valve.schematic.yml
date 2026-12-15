@@ -1,0 +1,6 @@
+type: schematic
+schematics:
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T4/Schematic_SF+_T4_3.Schematic_SF+_T4_3_C
+    register: false
+    recipes:
+      - /CounterLimiter/Recipes/Recipe_CounterValve.Recipe_CounterValve_C

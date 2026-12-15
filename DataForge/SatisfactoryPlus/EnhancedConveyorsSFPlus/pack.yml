@@ -1,0 +1,16 @@
+ref: EnhancedConveyorsSFPlus
+name: Enhanced Conveyors SatisfactoryPlus Patch
+version: 1.0.0
+description: >-
+  Uses SatisfactoryPlus materials for all belt and lift cost multipliers.
+  Keep Enhanced Conveyors installed and remove its standalone SF+ patch.
+contributer: Kyri123
+enabled: true
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - EnhancedConveyors
+  modVersion:
+    SatisfactoryPlus: ">=2026.4.826"
+    EnhancedConveyors: ">=1.2.8"
+priority: 10000

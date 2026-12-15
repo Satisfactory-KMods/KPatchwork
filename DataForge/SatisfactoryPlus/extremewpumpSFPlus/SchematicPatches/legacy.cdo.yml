@@ -1,0 +1,11 @@
+type: cdo
+patches:
+  - target: /extremewpump/schematic/schematic_ewp.schematic_ewp_C
+    properties:
+      # Preserve the original purchase class while moving its only unlock to SF+.
+      - path: mType
+        value: EST_Custom
+      - path: mSchematicDependencies
+        value: []
+      - path: mUnlocks
+        op: clear

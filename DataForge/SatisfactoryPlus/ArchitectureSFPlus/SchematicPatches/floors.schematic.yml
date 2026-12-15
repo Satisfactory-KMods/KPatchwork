@@ -1,0 +1,14 @@
+type: schematic
+schematics:
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T3/Schematic_SF+_T3_4.Schematic_SF+_T3_4_C
+    register: false
+    recipes:
+      - /Architecture/Foundations/GripMetal/4x4x1/Recipe_Foundation_GripMetal_4x4x1.Recipe_Foundation_GripMetal_4x4x1_C
+      - /Architecture/Foundations/GripMetal/4x4x2/Recipe_Foundation_GripMetal_4x4x2.Recipe_Foundation_GripMetal_4x4x2_C
+      - /Architecture/Foundations/GripMetal/4x4x4/Recipe_Foundation_GripMetal_4x4x4.Recipe_Foundation_GripMetal_4x4x4_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+    register: false
+    recipes:
+      - /Architecture/Foundations/Asphalt/4x4x1/Recipe_Foundation_Asphalt_4x4x1.Recipe_Foundation_Asphalt_4x4x1_C
+      - /Architecture/Foundations/Asphalt/4x4x2/Recipe_Foundation_Asphalt_4x4x2.Recipe_Foundation_Asphalt_4x4x2_C
+      - /Architecture/Foundations/Asphalt/4x4x4/Recipe_Foundation_Asphalt_4x4x4.Recipe_Foundation_Asphalt_4x4x4_C

@@ -1,0 +1,33 @@
+# AMkPlusLiteSubsystem::SetRecipes inserts entries into vanilla unlocks at Init.
+# SetFactory formats these two pump descriptions on world construction, even without a KDF reload.
+# Keep its overclock setting and the holder identity. Only the nominal rates are fixed.
+type: cdo
+patches:
+  - target: /MkPlusLite/BP_MkPlusLiteSubsystem.BP_MkPlusLiteSubsystem_C
+    properties:
+      - path: recipesToSchem
+        value: []
+      - path: factory[11].Desc
+        value:
+          ns: MkPlusLiteSFPlus
+          key: WaterExtractorMk2Factory
+          source: |-
+            Extracts 360 m³ of water per minute at 100% clock speed.
+
+            Overclocking mode · {OCMode}
+      - path: factory[12].Desc
+        value:
+          ns: MkPlusLiteSFPlus
+          key: OilExtractorMk2Factory
+          source: |-
+            Extracts 180 m³ of crude oil per minute on a normal node at 100% clock speed.
+
+            Overclocking mode · {OCMode}
+  - target: /MkPlusLite/Schematics/Schem_Holder_MkPlusLite.Schem_Holder_MkPlusLite_C
+    properties:
+      - path: mType
+        value: EST_Custom
+      - path: mSchematicDependencies
+        value: []
+      - path: mUnlocks
+        value: []

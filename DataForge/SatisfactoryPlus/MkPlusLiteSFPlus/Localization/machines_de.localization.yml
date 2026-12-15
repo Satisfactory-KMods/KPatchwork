@@ -1,0 +1,37 @@
+type: localization
+namespace: MkPlusLiteSFPlus
+culture: de
+entries:
+  WaterExtractorMk2:
+    source: |-
+      Extracts 360 m³ of water per minute at 100% clock speed.
+    text: |-
+      Bei 100 % Takt fördert die Pumpe 360 m³ Wasser pro Minute.
+  OilExtractorMk2:
+    source: |-
+      Extracts 180 m³ of crude oil per minute on a normal node at 100% clock speed.
+    text: |-
+      Auf einem normalen Vorkommen fördert die Pumpe bei 100 % Takt 180 m³ Rohöl pro Minute.
+  NuclearGeneratorMk2:
+    source: |-
+      Consumes nuclear fuel rods and cooling water to produce electricity.
+    text: |-
+      Erzeugt Strom aus Kernbrennstäben und Kühlwasser.
+  WaterExtractorMk2Factory:
+    source: |-
+      Extracts 360 m³ of water per minute at 100% clock speed.
+
+      Overclocking mode · {OCMode}
+    text: |-
+      Bei 100 % Takt fördert die Pumpe 360 m³ Wasser pro Minute.
+
+      Übertaktungsmodus · {OCMode}
+  OilExtractorMk2Factory:
+    source: |-
+      Extracts 180 m³ of crude oil per minute on a normal node at 100% clock speed.
+
+      Overclocking mode · {OCMode}
+    text: |-
+      Auf einem normalen Vorkommen fördert die Pumpe bei 100 % Takt 180 m³ Rohöl pro Minute.
+
+      Übertaktungsmodus · {OCMode}

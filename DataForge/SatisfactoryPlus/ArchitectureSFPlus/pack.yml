@@ -1,0 +1,17 @@
+ref: ArchitectureSFPlus
+name: Architecture + 01 SatisfactoryPlus Patch
+version: 1.0.0
+description: >-
+  Build corners, windows and glass floors with Tier 1 materials. Grip metal foundations
+  unlock with Basic Steel Production and asphalt foundations with Oil Processing.
+contributer: Kyri123
+enabled: true
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - Architecture
+    - JeanMichelCommonlib
+  modVersion:
+    SatisfactoryPlus: ">=2026.4.826"
+    Architecture: "^3.0.5"
+    JeanMichelCommonlib: "3.0.3"

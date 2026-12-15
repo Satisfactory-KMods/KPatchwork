@@ -1,0 +1,49 @@
+type: cdo
+patches:
+  - target:
+      - /Architecture/Walls/Framed_Windows/AngledFrame/Recipe_AngledFrame_Window_Corner.Recipe_AngledFrame_Window_Corner_C
+      - /Architecture/Walls/Frameless_Windows/Corner/Recipe_GlassWindow_Corner.Recipe_GlassWindow_Corner_C
+      - /Architecture/Walls/Frameless_Windows/Wall/Recipe_GlassWindow_Wall.Recipe_GlassWindow_Wall_C
+      - /Architecture/Walls/Frameless_Windows/Wall_4x1/Recipe_GlassWindow_Wall_4x1.Recipe_GlassWindow_Wall_4x1_C
+      - /Architecture/Walls/Frameless_Windows/Wall_4x2/Recipe_GlassWindow_Wall_4x2.Recipe_GlassWindow_Wall_4x2_C
+      - /Architecture/Walls/Frameless_Windows/Wall_8x1/Recipe_GlassWindow_Wall_8x1.Recipe_GlassWindow_Wall_8x1_C
+      - /Architecture/Walls/Frameless_Windows/Wall_8x2/Recipe_GlassWindow_Wall_8x2.Recipe_GlassWindow_Wall_8x2_C
+      - /Architecture/Walls/Frameless_Windows/Wall_Triangular_4x1/Recipe_GlassWindow_Wall_Triangular_4x1.Recipe_GlassWindow_Wall_Triangular_4x1_C
+      - /Architecture/Walls/Frameless_Windows/Wall_Triangular_4x2/Recipe_GlassWindow_Wall_Triangular_4x2.Recipe_GlassWindow_Wall_Triangular_4x2_C
+      - /Architecture/Walls/Frameless_Windows/Wall_Triangular_4x4/Recipe_GlassWindow_Wall_Triangular_4x4.Recipe_GlassWindow_Wall_Triangular_4x4_C
+      - /Architecture/Walls/Frameless_Windows/Wall_Triangular_8x1/Recipe_GlassWindow_Wall_Triangular_8x1.Recipe_GlassWindow_Wall_Triangular_8x1_C
+      - /Architecture/Walls/Frameless_Windows/Wall_Triangular_8x2/Recipe_GlassWindow_Wall_Triangular_8x2.Recipe_GlassWindow_Wall_Triangular_8x2_C
+      - /Architecture/Walls/Frameless_Windows/Wall_Triangular_8x4/Recipe_GlassWindow_Wall_Triangular_8x4.Recipe_GlassWindow_Wall_Triangular_8x4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
+            Amount: 10
+  - target:
+      - /Architecture/Walls/Windows_Walls/Frame_Window/Concrete/Recipe_FrameWindow_Concrete_Corner.Recipe_FrameWindow_Concrete_Corner_C
+      - /Architecture/Walls/Windows_Walls/Panel_Window/Concrete/Recipe_PanelWindow_Concrete_Corner.Recipe_PanelWindow_Concrete_Corner_C
+      - /Architecture/Walls/Windows_Walls/Reinforced_Window/Concrete/Recipe_Reinforced_Window_Concrete_Corner.Recipe_Reinforced_Window_Concrete_Corner_C
+      - /Architecture/Walls/Windows_Walls/Single_Window/Concrete/Recipe_SingleWindow_Concrete_Corner.Recipe_SingleWindow_Concrete_Corner_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
+            Amount: 10
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C
+            Amount: 10
+  - target:
+      - /Architecture/Walls/Windows_Walls/Frame_Window/Ficsit/Recipe_FrameWindow_Ficsit_Corner.Recipe_FrameWindow_Ficsit_Corner_C
+      - /Architecture/Walls/Windows_Walls/Frame_Window/Steel/Recipe_FrameWindow_Steel_Corner.Recipe_FrameWindow_Steel_Corner_C
+      - /Architecture/Walls/Windows_Walls/Panel_Window/Ficsit/Recipe_PanelWindow_Ficsit_Corner.Recipe_PanelWindow_Ficsit_Corner_C
+      - /Architecture/Walls/Windows_Walls/Panel_Window/Steel/Recipe_PanelWindow_Steel_Corner.Recipe_PanelWindow_Steel_Corner_C
+      - /Architecture/Walls/Windows_Walls/Reinforced_Window/Ficsit/Recipe_Reinforced_Window_Ficsit_Corner.Recipe_Reinforced_Window_Ficsit_Corner_C
+      - /Architecture/Walls/Windows_Walls/Reinforced_Window/Steel/Recipe_Reinforced_Window_Steel_Corner.Recipe_Reinforced_Window_Steel_Corner_C
+      - /Architecture/Walls/Windows_Walls/Single_Window/Ficsit/Recipe_SingleWindow_Ficsit_Corner.Recipe_SingleWindow_Ficsit_Corner_C
+      - /Architecture/Walls/Windows_Walls/Single_Window/Steel/Recipe_SingleWindow_Steel_Corner.Recipe_SingleWindow_Steel_Corner_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
+            Amount: 10
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 10

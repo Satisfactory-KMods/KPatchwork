@@ -1,0 +1,13 @@
+type: cdo
+patches:
+  - target:
+      - /ModularStations/Buildables/BasePlatforms/Recipe_BasePlatformDummy.Recipe_BasePlatformDummy_C
+      - /ModularStations/Buildables/BasePlatforms/Recipe_BasePlatformEmpty.Recipe_BasePlatformEmpty_C
+      - /ModularStations/Buildables/Middle/Recipe_TrainGantryMiddle.Recipe_TrainGantryMiddle_C
+      - /ModularStations/Buildables/Middle/Recipe_TrainStationMiddle.Recipe_TrainStationMiddle_C
+      - /ModularStations/Buildables/Middle/Recipe_TrainStationMiddle_Cap.Recipe_TrainStationMiddle_Cap_C
+    properties:
+      - path: mIngredients
+        value:
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C, Amount: 25 }
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C, Amount: 50 }

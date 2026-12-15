@@ -1,0 +1,23 @@
+type: cdo
+patches:
+  # Disable only the optional Deanium injection into the two well defaults during Post Initialization.
+  - target: /MkPlusLite/RootGameWorld_MkPlusLite.RootGameWorld_MkPlusLite_C
+    properties:
+      - path: deanium.Activator
+        value: None
+  - target:
+      - /MkPlusLite/Buildables/WaterPump/Desc_WaterPump_Mk2.Desc_WaterPump_Mk2_C
+      - /MkPlusLite/Buildables/OilPump/Desc_OilPump_Mk2.Desc_OilPump_Mk2_C
+      - /MkPlusLite/Buildables/FrackingExtractor/Desc_FrackingExtractor_Mk2.Desc_FrackingExtractor_Mk2_C
+      - /MkPlusLite/Buildables/FrackingSmasher/Desc_FrackingSmasher_Mk2.Desc_FrackingSmasher_Mk2_C
+    properties:
+      - path: mGameplayTags
+        op: append
+        value:
+          - KMods.Scanner.Extractor.Allowed
+  - target: /MkPlusLite/Buildables/MinerMk4/Desc_Miner_Mk4.Desc_Miner_Mk4_C
+    properties:
+      - path: mGameplayTags
+        op: append
+        value:
+          - KMods.Scanner.Extractor.Disallowed

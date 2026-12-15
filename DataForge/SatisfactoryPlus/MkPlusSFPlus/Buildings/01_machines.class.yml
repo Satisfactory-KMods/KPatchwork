@@ -1,0 +1,171 @@
+type: class
+classes:
+  - id: Build_CrusherMk2
+    parent: /KLib/Assets/Buildings/Crusher/Build_Crusher.Build_Crusher_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_CrusherMk2
+        source: Crusher Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_Crusher
+      mManufacturingSpeed: 3.0
+      mMinimumProducingTime: 1.0
+      mPowerConsumption: 12.0
+  - id: Build_CrusherMk3
+    parent: /KLib/Assets/Buildings/Crusher/Build_Crusher.Build_Crusher_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_CrusherMk3
+        source: Crusher Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_Crusher
+      mManufacturingSpeed: 5.0
+      mPowerConsumption: 20.0
+  - id: Build_SorterMk2
+    parent: /KLib/Assets/Buildings/Sorter/Build_SorterMk1.Build_SorterMk1_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_SorterMk2
+        source: Sorter Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_Sorter
+      mManufacturingSpeed: 3.0
+      mFluidStackSizeMultiplier: 3
+      mPowerConsumption: 45.0
+  - id: Build_SorterMk3
+    parent: /KLib/Assets/Buildings/Sorter/Build_SorterMk1.Build_SorterMk1_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_SorterMk3
+        source: Sorter Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_Sorter
+      mManufacturingSpeed: 5.0
+      mPowerConsumption: 75.0
+  - id: Build_FlexibleBlastFurnaceSmelterMk2
+    parent: /KLib/Assets/Buildings/FlexibleBlastFurnace/Build_FlexibleBlastFurnaceSmelter.Build_FlexibleBlastFurnaceSmelter_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_FlexibleBlastFurnaceSmelterMk2
+        source: Flexible Blast Furnace Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_FlexibleBlastFurnace
+      mManufacturingSpeed: 3.0
+      mFluidStackSizeMultiplier: 3
+      mPowerConsumption: 150.0
+  - id: Build_FlexibleBlastFurnaceSmelterMk3
+    parent: /KLib/Assets/Buildings/FlexibleBlastFurnace/Build_FlexibleBlastFurnaceSmelter.Build_FlexibleBlastFurnaceSmelter_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_FlexibleBlastFurnaceSmelterMk3
+        source: Flexible Blast Furnace Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_FlexibleBlastFurnace
+      mManufacturingSpeed: 5.0
+      mPowerConsumption: 250.0
+  - id: Build_SoldiferAndCoolerMk2
+    parent: /KLib/Assets/Buildings/SoldifierAndCooler/Build_SoldifierAndCooler.Build_SoldifierAndCooler_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_SoldiferAndCoolerMk2
+        source: Reformer Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_SoldifierAndCooler
+      mManufacturingSpeed: 3.0
+      mFluidStackSizeMultiplier: 3
+      mPowerConsumption: 75.0
+  - id: Build_SoldiferAndCoolerMk3
+    parent: /KLib/Assets/Buildings/SoldifierAndCooler/Build_SoldifierAndCooler.Build_SoldifierAndCooler_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_SoldiferAndCoolerMk3
+        source: Reformer Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_SoldifierAndCooler
+      mManufacturingSpeed: 5.0
+      mPowerConsumption: 125.0
+  - id: Build_ChemReactorMk2
+    parent: /KLib/Assets/Buildings/ChemReactor/Build_ChemReactor.Build_ChemReactor_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_ChemReactorMk2
+        source: Chemical Reactor Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_ChemReactor
+      mManufacturingSpeed: 3.0
+      mFluidStackSizeMultiplier: 3
+      mPowerConsumption: 150.0
+  - id: Build_ChemReactorMk3
+    parent: /KLib/Assets/Buildings/ChemReactor/Build_ChemReactor.Build_ChemReactor_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_ChemReactorMk3
+        source: Chemical Reactor Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_ChemReactor
+      mManufacturingSpeed: 5.0
+      mPowerConsumption: 250.0
+  - id: Build_BioWaterExtractor_SF_Mk2
+    parent: /KLib/Assets/Buildings/BioWaterExtractor/Build_BioWaterExtractor_SF+.Build_BioWaterExtractor_SF+_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_BioWaterExtractor_SF_Mk2
+        source: Algal Mass Extractor Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_BioWaterExtractor
+      mExtractCycleTime: 0.5
+      mFluidStackSizeMultiplier: 3
+  - id: Build_OreWascherMk2
+    parent: /KLib/Assets/Buildings/OreWasher/Build_OreWascher.Build_OreWascher_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_OreWascherMk2
+        source: Wet Washer Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_OreWascher
+      mManufacturingSpeed: 3.0
+      mPowerConsumption: 22.5
+  - id: Build_OreWascherMk3
+    parent: /KLib/Assets/Buildings/OreWasher/Build_OreWascher.Build_OreWascher_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_OreWascherMk3
+        source: Wet Washer Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_OreWascher
+      mManufacturingSpeed: 5.0
+      mPowerConsumption: 37.5
+  - id: Build_AB_FluidPackerMk2
+    parent: /AB_FluidExtras/FluidPacker/Build_AB_FluidPacker.Build_AB_FluidPacker_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_AB_FluidPackerMk2
+        source: A.I. Fluid Packer Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_AB_FluidPacker
+      mManufacturingSpeed: 3.0
+      mFluidStackSizeMultiplier: 3
+  - id: Build_AB_FluidPackerMk3
+    parent: /AB_FluidExtras/FluidPacker/Build_AB_FluidPacker.Build_AB_FluidPacker_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_AB_FluidPackerMk3
+        source: A.I. Fluid Packer Mk3
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_AB_FluidPacker
+      mManufacturingSpeed: 5.0
+  - id: Build_AB_MiniExMk2
+    parent: /AB_FluidExtras/MiniExtractor/Build_AB_MiniEx.Build_AB_MiniEx_C
+    properties:
+      mDisplayName:
+        ns: MkPlusSFPlus
+        key: Build_AB_MiniExMk2
+        source: Mini Water Extractor Mk2
+      mHologramClass: /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Holo_AB_MiniEx
+      mExtractCycleTime: 0.6
+      mPowerConsumption: 10.0
+      mItemsPerCycle: 1500
+      mDescription:
+        ns: MkPlusSFPlus
+        key: MiniExtractorMk2.Description
+        source: 'Extracts 150 m³ of water per minute at 100% clock speed. Head lift: 10 meters.'

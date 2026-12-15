@@ -1,0 +1,19 @@
+ref: MkPlusLiteSFPlus
+name: Industrial Evolution Lite SatisfactoryPlus Patch
+version: 1.0.0
+description: >-
+  Unlocks Mk.2 machines through SatisfactoryPlus progression. The Modular Miner stays in use.
+  With Industrial Evolution installed, existing Lite machines stay in service while new builds use the full mod.
+contributer: Kyri123
+enabled: true
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - MkPlusLite
+    - MkPlusLibs
+  modVersion:
+    SatisfactoryPlus: ">=2026.4.826"
+    MkPlusLite: "^1.5.6"
+    MkPlusLibs: "^1.3.10"
+# SF+ establishes the base machine values and subclass rules first.
+priority: 50

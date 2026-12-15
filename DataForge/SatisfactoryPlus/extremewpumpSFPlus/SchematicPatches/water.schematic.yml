@@ -1,0 +1,6 @@
+type: schematic
+schematics:
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_5.Schematic_SF+_T6_5_C
+    register: false
+    recipes:
+      - /extremewpump/Recipe/recipe_ewp.recipe_ewp_C

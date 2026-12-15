@@ -1,0 +1,41 @@
+type: cdo
+patches:
+  - target:
+      - /Architecture/Foundations/Asphalt/4x4x1/Recipe_Foundation_Asphalt_4x4x1.Recipe_Foundation_Asphalt_4x4x1_C
+      - /Architecture/Foundations/Asphalt/4x4x2/Recipe_Foundation_Asphalt_4x4x2.Recipe_Foundation_Asphalt_4x4x2_C
+      - /Architecture/Foundations/Asphalt/4x4x4/Recipe_Foundation_Asphalt_4x4x4.Recipe_Foundation_Asphalt_4x4x4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Asphalt/Desc_Asphalt.Desc_Asphalt_C
+            Amount: 10
+  - target:
+      - /Architecture/Foundations/CoatedConrete/4x4x1/Recipe_Foundation_CoatedConcrete_4x4x1.Recipe_Foundation_CoatedConcrete_4x4x1_C
+      - /Architecture/Foundations/CoatedConrete/4x4x2/Recipe_Foundation_CoatedConcrete_4x4x2.Recipe_Foundation_CoatedConcrete_4x4x2_C
+      - /Architecture/Foundations/CoatedConrete/4x4x4/Recipe_Foundation_CoatedConcrete_4x4x4.Recipe_Foundation_CoatedConcrete_4x4x4_C
+      - /Architecture/Foundations/Concrete/4x4x1/Recipe_Foundation_Concrete_4x4x1.Recipe_Foundation_Concrete_4x4x1_C
+      - /Architecture/Foundations/Concrete/4x4x2/Recipe_Foundation_Concrete_4x4x2.Recipe_Foundation_Concrete_4x4x2_C
+      - /Architecture/Foundations/Concrete/4x4x4/Recipe_Foundation_Concrete_4x4x4.Recipe_Foundation_Concrete_4x4x4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C
+            Amount: 10
+  - target:
+      - /Architecture/Foundations/Ficsit/4x4x1/Recipe_Foundation_Ficsit_4x4x1.Recipe_Foundation_Ficsit_4x4x1_C
+      - /Architecture/Foundations/Ficsit/4x4x2/Recipe_Foundation_Ficsit_4x4x2.Recipe_Foundation_Ficsit_4x4x2_C
+      - /Architecture/Foundations/Ficsit/4x4x4/Recipe_Foundation_Ficsit_4x4x4.Recipe_Foundation_Ficsit_4x4x4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronPlate/Desc_IronPlate.Desc_IronPlate_C
+            Amount: 10
+  - target:
+      - /Architecture/Foundations/GripMetal/4x4x1/Recipe_Foundation_GripMetal_4x4x1.Recipe_Foundation_GripMetal_4x4x1_C
+      - /Architecture/Foundations/GripMetal/4x4x2/Recipe_Foundation_GripMetal_4x4x2.Recipe_Foundation_GripMetal_4x4x2_C
+      - /Architecture/Foundations/GripMetal/4x4x4/Recipe_Foundation_GripMetal_4x4x4.Recipe_Foundation_GripMetal_4x4x4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: 10

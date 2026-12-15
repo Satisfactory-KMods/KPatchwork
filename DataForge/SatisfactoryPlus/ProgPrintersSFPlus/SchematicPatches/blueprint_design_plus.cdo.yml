@@ -1,0 +1,14 @@
+type: cdo
+conditions:
+  hasMod: KBlueprintDesignPlus
+patches:
+  - target: /KBlueprintDesignPlus/Schematic_6.Schematic_6_C
+    properties:
+      - path: mSchematicDependencies
+        value: []
+      # SF+ Mk.3 and Progressive X8 already cover these two cubes. Keep the non-cubic designers.
+      - path: mUnlocks[0].mRecipes
+        op: remove
+        value:
+          - /KBlueprintDesignPlus/Recipe_BlueprintDesignerMk2.Recipe_BlueprintDesignerMk2_C
+          - /KBlueprintDesignPlus/Recipe_BlueprintDesignerMk3.Recipe_BlueprintDesignerMk3_C

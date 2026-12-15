@@ -1,0 +1,22 @@
+type: cdo
+patches:
+  - target: /CounterLimiter/Recipes/Recipe_CounterLimiter.Recipe_CounterLimiter_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_BronzePlates.Desc_BronzePlates_C
+            Amount: 10
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Wires/Desc_TinnedWire.Desc_TinnedWire_C
+            Amount: 10
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Cable/Desc_Cable.Desc_Cable_C
+            Amount: 10
+  - target: /CounterLimiter/Recipes/Recipe_CounterValve.Recipe_CounterValve_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPipe/Desc_SteelPipe.Desc_SteelPipe_C
+            Amount: 10
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_BrassPlates.Desc_BrassPlates_C
+            Amount: 10
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Screw/Desc_SteelBolt.Desc_SteelBolt_C
+            Amount: 10

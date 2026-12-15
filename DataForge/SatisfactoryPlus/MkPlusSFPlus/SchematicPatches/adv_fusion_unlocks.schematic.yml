@@ -7,4 +7,4 @@ schematics:
         properties:
           - path: mRecipes
             value:
-              - /MkPlusSFPlus/Buildings/Crusher/Recipe_CrusherMk3.Recipe_CrusherMk3_C
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_CrusherMk3

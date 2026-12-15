@@ -1,0 +1,25 @@
+type: cdo
+patches:
+  - target: /Architecture/Schematic_Architecture+.Schematic_Architecture+_C
+    properties:
+      - path: mTechTier
+        value: 1
+      - path: mSchematicDependencies
+        value: []
+      - path: mCost
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C
+            Amount: 100
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 100
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
+            Amount: 50
+      - path: mUnlocks[0].mRecipes
+        op: remove
+        value:
+          - /Architecture/Foundations/GripMetal/4x4x1/Recipe_Foundation_GripMetal_4x4x1.Recipe_Foundation_GripMetal_4x4x1_C
+          - /Architecture/Foundations/GripMetal/4x4x2/Recipe_Foundation_GripMetal_4x4x2.Recipe_Foundation_GripMetal_4x4x2_C
+          - /Architecture/Foundations/GripMetal/4x4x4/Recipe_Foundation_GripMetal_4x4x4.Recipe_Foundation_GripMetal_4x4x4_C
+          - /Architecture/Foundations/Asphalt/4x4x1/Recipe_Foundation_Asphalt_4x4x1.Recipe_Foundation_Asphalt_4x4x1_C
+          - /Architecture/Foundations/Asphalt/4x4x2/Recipe_Foundation_Asphalt_4x4x2.Recipe_Foundation_Asphalt_4x4x2_C
+          - /Architecture/Foundations/Asphalt/4x4x4/Recipe_Foundation_Asphalt_4x4x4.Recipe_Foundation_Asphalt_4x4x4_C

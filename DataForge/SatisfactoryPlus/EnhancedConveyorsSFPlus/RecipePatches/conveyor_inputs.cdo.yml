@@ -1,0 +1,79 @@
+# Keep the mod's own session settings, speed handling and recipe writer.
+# Its world module reads these unscaled arrays during INITIALIZATION.
+type: cdo
+conditions:
+  hasMod: EnhancedConveyorsSFPlus
+  ifNotMatch: true
+patches:
+  - target: /EnhancedConveyors/RootGameWorld_EnhancedConveyors.RootGameWorld_EnhancedConveyors_C
+    properties:
+      # BeltMk1
+      - path: Buildables_Struc[0].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronScrew/Desc_IronScrew.Desc_IronScrew_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronPlate/Desc_IronPlate.Desc_IronPlate_C
+            Amount: 1
+      # BeltMk2
+      - path: Buildables_Struc[1].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk1.Desc_BeltDriveMk1_C
+            Amount: 1
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 1
+      # BeltMk3
+      - path: Buildables_Struc[2].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk2.Desc_BeltDriveMk2_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: 1
+      # BeltMk4
+      - path: Buildables_Struc[3].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk3.Desc_BeltDriveMk3_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
+            Amount: 1
+      # BeltMk5
+      - path: Buildables_Struc[4].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk4.Desc_BeltDriveMk4_C
+            Amount: 1
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Screw/Desc_SteelBolt.Desc_SteelBolt_C
+            Amount: 2
+      # LiftMk1
+      - path: Buildables_Struc[6].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronScrew/Desc_IronScrew.Desc_IronScrew_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronPlate/Desc_IronPlate.Desc_IronPlate_C
+            Amount: 1
+      # LiftMk2
+      - path: Buildables_Struc[7].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk1.Desc_BeltDriveMk1_C
+            Amount: 1
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 1
+      # LiftMk3
+      - path: Buildables_Struc[8].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk2.Desc_BeltDriveMk2_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: 1
+      # LiftMk4
+      - path: Buildables_Struc[9].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk3.Desc_BeltDriveMk3_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
+            Amount: 1
+      # LiftMk5
+      - path: Buildables_Struc[10].Ingredients_20_EF6CE1ED4686A85DFC5749BDD1FB7A7F
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk4.Desc_BeltDriveMk4_C
+            Amount: 1
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Screw/Desc_SteelBolt.Desc_SteelBolt_C
+            Amount: 2

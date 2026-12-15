@@ -7,5 +7,5 @@ schematics:
         properties:
           - path: mRecipes
             value:
-              - /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Recipe_FlexibleBlastFurnaceSmelterMk2.Recipe_FlexibleBlastFurnaceSmelterMk2_C
-              - /MkPlusSFPlus/Buildings/Reformer/Recipe_SoldifierAndCoolerMk2.Recipe_SoldifierAndCoolerMk2_C
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_FlexibleBlastFurnaceSmelterMk2
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_SoldifierAndCoolerMk2

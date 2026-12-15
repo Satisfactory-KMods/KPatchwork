@@ -1,0 +1,22 @@
+type: cdo
+patches:
+  - target:
+      - /Architecture/Glass_Foundation/Corner/Recipe_GlassFrameFoundation_Corner.Recipe_GlassFrameFoundation_Corner_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V1/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V1.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V1_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V2/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V2.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V2_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V3/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V3.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V3_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V4/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V4.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V4_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V5/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V5.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V5_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V6/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V6.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V6_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V7/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V7.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V7_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V8/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V8.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V8_C
+      - /Architecture/Glass_Foundation/8x1/8x1_V9/Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V9.Recipe_GlassFrameFoundation_GlassFrameFoundation_8x1_V9_C
+      - /Architecture/Glass_Foundation/Half/Recipe_GlassFrameFoundation_Half.Recipe_GlassFrameFoundation_Half_C
+      - /Architecture/Glass_Foundation/Quarter/Recipe_GlassFrameFoundation_Quarter.Recipe_GlassFrameFoundation_Quarter_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
+            Amount: 10
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 10

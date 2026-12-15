@@ -1,0 +1,20 @@
+type: cdo
+patches:
+  - target:
+      - /Architecture/Basics_Walls/1M/Concrete/Recipe_BasicWall_1M_Concrete_Corner.Recipe_BasicWall_1M_Concrete_Corner_C
+      - /Architecture/Basics_Walls/4M/Concrete/Recipe_BasicWall_4M_Concrete_Corner.Recipe_BasicWall_4M_Concrete_Corner_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C
+            Amount: 10
+  - target:
+      - /Architecture/Basics_Walls/1M/Ficsit/Recipe_BasicWall_1M_Ficsit_Corner.Recipe_BasicWall_1M_Ficsit_Corner_C
+      - /Architecture/Basics_Walls/1M/Steel/Recipe_BasicWall_1M_Steel_Corner.Recipe_BasicWall_1M_Steel_Corner_C
+      - /Architecture/Basics_Walls/4M/Ficsit/Recipe_BasicWall_4M_Ficsit_Corner.Recipe_BasicWall_4M_Ficsit_Corner_C
+      - /Architecture/Basics_Walls/4M/Steel/Recipe_BasicWall_4M_Steel_Corner.Recipe_BasicWall_4M_Steel_Corner_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 10

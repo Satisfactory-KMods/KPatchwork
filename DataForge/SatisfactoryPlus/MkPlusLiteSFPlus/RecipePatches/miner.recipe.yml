@@ -1,0 +1,4 @@
+# Retain the original dismantle cost and actor. Suppress restored and future Build Gun access.
+type: recipe
+remove:
+  - /MkPlusLite/Buildables/MinerMk4/Recipe_Miner_Mk4.Recipe_Miner_Mk4_C

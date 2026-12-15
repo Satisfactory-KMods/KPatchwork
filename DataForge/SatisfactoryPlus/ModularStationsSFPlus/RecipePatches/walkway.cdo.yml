@@ -1,0 +1,9 @@
+type: cdo
+patches:
+  - target:
+      - /ModularStations/Buildables/Walkway/Recipe_Walkway.Recipe_Walkway_C
+    properties:
+      - path: mIngredients
+        value:
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C, Amount: 10 }
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C, Amount: 10 }

@@ -1,0 +1,36 @@
+type: class
+classes:
+  - id: Holo_Crusher
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /KLib/Assets/Buildings/Crusher/Build_Crusher.Build_Crusher_C
+  - id: Holo_Sorter
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /KLib/Assets/Buildings/Sorter/Build_SorterMk1.Build_SorterMk1_C
+  - id: Holo_FlexibleBlastFurnace
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /KLib/Assets/Buildings/FlexibleBlastFurnace/Build_FlexibleBlastFurnaceSmelter.Build_FlexibleBlastFurnaceSmelter_C
+  - id: Holo_SoldifierAndCooler
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /KLib/Assets/Buildings/SoldifierAndCooler/Build_SoldifierAndCooler.Build_SoldifierAndCooler_C
+  - id: Holo_ChemReactor
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /KLib/Assets/Buildings/ChemReactor/Build_ChemReactor.Build_ChemReactor_C
+  - id: Holo_BioWaterExtractor
+    parent: /Script/MkPlusLibs.Upgrade_ExtractorHologram
+  - id: Holo_OreWascher
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /KLib/Assets/Buildings/OreWasher/Build_OreWascher.Build_OreWascher_C
+  - id: Holo_AB_FluidPacker
+    parent: /Script/MkPlusLibs.Upgrade_Hologram
+    properties:
+      ClassToUpgrade: /AB_FluidExtras/FluidPacker/Build_AB_FluidPacker.Build_AB_FluidPacker_C
+  - id: Holo_AB_MiniEx
+    parent: /Script/MkPlusLibs.Upgrade_WaterPumpHologram
+    properties:
+      ClassToUpgrade: /AB_FluidExtras/MiniExtractor/Build_AB_MiniEx.Build_AB_MiniEx_C

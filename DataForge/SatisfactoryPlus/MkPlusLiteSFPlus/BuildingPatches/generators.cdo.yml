@@ -1,0 +1,41 @@
+# Double the SF+ base output. Keep the SF+ fuel and coolant contracts.
+type: cdo
+patches:
+  - target: /MkPlusLite/Buildables/GeneratorCoal/Build_GeneratorCoal_Mk2.Build_GeneratorCoal_Mk2_C
+    properties:
+      - path: mPowerProduction
+        value: 400.0
+      - path: mRequiresSupplementalResource
+        value: true
+      - path: mSupplementalResourceClass
+        value: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
+      - path: mSupplementalLoadAmount
+        value: 1000
+      - path: mSupplementalToPowerRatio
+        value: 2.5
+      - path: mDefaultFuelClasses
+        value:
+          - /Game/FactoryGame/Resource/RawResources/Coal/Desc_Coal.Desc_Coal_C
+          - /Game/FactoryGame/Resource/Parts/PetroleumCoke/Desc_PetroleumCoke.Desc_PetroleumCoke_C
+          - /KLib/Assets/Parts/Production/Powder/Desc_CarbonDust.Desc_CarbonDust_C
+  - target: /MkPlusLite/Buildables/GeneratorFuel/Build_GeneratorFuel_Mk2.Build_GeneratorFuel_Mk2_C
+    properties:
+      - path: mPowerProduction
+        value: 1000.0
+  - target: /MkPlusLite/Buildables/GeneratorNuclear/Build_GeneratorNuclear_Mk2.Build_GeneratorNuclear_Mk2_C
+    properties:
+      - path: mPowerProduction
+        value: 20000.0
+      - path: mRequiresSupplementalResource
+        value: true
+      - path: mSupplementalResourceClass
+        value: /KLib/Assets/Ressources/Raw/Fluids/Desc_CoolingWater.Desc_CoolingWater_C
+      - path: mSupplementalLoadAmount
+        value: 5000
+      - path: mSupplementalToPowerRatio
+        value: 0.1
+      - path: mDescription
+        value:
+          ns: MkPlusLiteSFPlus
+          key: NuclearGeneratorMk2
+          source: Consumes nuclear fuel rods and cooling water to produce electricity.

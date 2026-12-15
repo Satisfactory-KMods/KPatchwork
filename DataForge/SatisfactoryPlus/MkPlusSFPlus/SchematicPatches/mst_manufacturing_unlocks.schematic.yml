@@ -7,4 +7,6 @@ schematics:
         properties:
           - path: mRecipes
             value:
-              - /MkPlusSFPlus/Buildings/Sorter/Recipe_SorterMk3.Recipe_SorterMk3_C
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_SorterMk3
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_FlexibleBlastFurnaceSmelterMk3
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_SoldifierAndCoolerMk3

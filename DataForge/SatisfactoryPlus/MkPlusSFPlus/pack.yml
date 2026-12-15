@@ -2,12 +2,17 @@ ref: MkPlusSFPlus
 name: Industrial Evolution SatisfactoryPlus Patch
 version: 1.3.0
 description: >-
-  Integrates Industrial Evolution with SatisfactoryPlus by extending extractor support, balancing
+  Adds 16 upgraded machines to Industrial Evolution research in SatisfactoryPlus, extending extractor support, balancing
   Converter and Quantum Encoder power use, and adapting milestones, research, storage, trains, and
   advanced production unlocks to SatisfactoryPlus progression.
 contributer: OGBrosephStalin
 enabled: true
+# The original standalone patch owns these class paths when installed.
 conditions:
-  hasMod:
-  - SatisfactoryPlus
-  - MkPlus
+  - hasMod: [SatisfactoryPlus, MkPlus, MkPlusLibs, KLib, AB_FluidExtras]
+    modVersion:
+      MkPlus: "^1.6.6"
+      MkPlusLibs: "^1.3.10"
+  - hasMod: MkPlusSFPlus
+    ifNotMatch: true
+priority: 50

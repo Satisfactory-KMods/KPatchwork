@@ -1,0 +1,15 @@
+ref: CounterLimiterSFPlus
+name: Throughput Counter and Limiter SatisfactoryPlus Patch
+version: 1.0.0
+description: >-
+  Unlock the belt counter in Tier 2 with bronze plates, tinned wire and cable.
+  The pipe meter unlocks with the standard valve in Factory Infrastructure Mk.2.
+contributer: Kyri123
+enabled: true
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - CounterLimiter
+  modVersion:
+    SatisfactoryPlus: ">=2026.4.826"
+    CounterLimiter: "^1.8.0"

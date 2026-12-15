@@ -1,0 +1,16 @@
+type: cdo
+patches:
+  - target:
+      - /ModularStations/Schematics/ResourceSink_ModularStationsBasic.ResourceSink_ModularStationsBasic_C
+      - /ModularStations/Schematics/ResourceSink_ModularStationsAdvanced.ResourceSink_ModularStationsAdvanced_C
+    properties:
+      # Both offers have one rail prerequisite. Keep their coupon prices and recipe lists intact.
+      - path: mSchematicDependencies
+        value:
+          - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+            properties:
+              - path: mSchematics
+                value:
+                  - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_6.Schematic_SF+_T5_6_C
+              - path: mRequireAllSchematicsToBePurchased
+                value: true

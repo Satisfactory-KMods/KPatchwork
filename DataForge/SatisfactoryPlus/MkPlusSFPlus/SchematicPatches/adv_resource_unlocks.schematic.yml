@@ -11,4 +11,4 @@ schematics:
               - /MkPlus/Buildables/OilPump/Recipe_OilPump_Mk2.Recipe_OilPump_Mk2_C
               - /MkPlus/Buildables/FrackingSmasher/Recipe_FrackingSmasher_Mk2.Recipe_FrackingSmasher_Mk2_C
               - /MkPlus/Buildables/FrackingExtractor/Recipe_FrackingExtractor_Mk2.Recipe_FrackingExtractor_Mk2_C
-              - /MkPlusSFPlus/Buildings/BioWaterExtractor/Recipe_BioWaterExtractor_SF+Mk2.Recipe_BioWaterExtractor_SF+Mk2_C
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_BioWaterExtractor_SF_Mk2

@@ -1,0 +1,33 @@
+# Normal purity, one-second cycles. Keep these defaults for existing Lite actors too.
+type: cdo
+patches:
+  - target: /MkPlusLite/Buildables/WaterPump/Build_WaterPump_Mk2.Build_WaterPump_Mk2_C
+    properties:
+      - path: mItemsPerCycle
+        value: 6000
+      - path: mExtractCycleTime
+        value: 1.0
+      - path: mPowerConsumption
+        value: 30.0
+      - path: mDescription
+        value:
+          ns: MkPlusLiteSFPlus
+          key: WaterExtractorMk2
+          source: Extracts 360 m³ of water per minute at 100% clock speed.
+  - target: /MkPlusLite/Buildables/OilPump/Build_OilPump_Mk2.Build_OilPump_Mk2_C
+    properties:
+      - path: mItemsPerCycle
+        value: 3000
+      - path: mExtractCycleTime
+        value: 1.0
+      - path: mDescription
+        value:
+          ns: MkPlusLiteSFPlus
+          key: OilExtractorMk2
+          source: Extracts 180 m³ of crude oil per minute on a normal node at 100% clock speed.
+  - target: /MkPlusLite/Buildables/FrackingExtractor/Build_FrackingExtractor_Mk2.Build_FrackingExtractor_Mk2_C
+    properties:
+      - path: mItemsPerCycle
+        value: 2000
+      - path: mExtractCycleTime
+        value: 1.0

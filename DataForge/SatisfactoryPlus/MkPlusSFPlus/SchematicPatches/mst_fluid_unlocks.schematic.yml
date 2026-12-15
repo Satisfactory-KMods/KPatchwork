@@ -8,7 +8,7 @@ schematics:
           - path: mRecipes
             value:
               - /MkPlus/Buildables/Refinery/Recipe_Refinery_Mk3.Recipe_Refinery_Mk3_C
-              - /MkPlusSFPlus/Buildings/OreWasher/Recipe_OreWascherMk3.Recipe_OreWascherMk3_C
-              - /MkPlusSFPlus/Buildings/ChemReactor/Recipe_ChemReactorMk3.Recipe_ChemReactorMk3_C
-              - /MkPlusSFPlus/Buildings/AIFluidPacker/Recipe_AB_FluidPackerMk3.Recipe_AB_FluidPackerMk3_C
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_OreWascherMk3
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_ChemReactorMk3
+              - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Recipe_AB_FluidPackerMk3
               - /MkPlus/Buildables/GeneratorFuel/Recipe_GeneratorFuel_Mk2.Recipe_GeneratorFuel_Mk2_C

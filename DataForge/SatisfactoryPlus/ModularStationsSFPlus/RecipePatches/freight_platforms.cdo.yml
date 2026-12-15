@@ -1,0 +1,14 @@
+type: cdo
+patches:
+  - target:
+      - /ModularStations/Buildables/BasePlatforms/Recipe_BasePlatformFluid.Recipe_BasePlatformFluid_C
+      - /ModularStations/Buildables/BasePlatforms/Recipe_BasePlatformFluid_Underfed.Recipe_BasePlatformFluid_Underfed_C
+      - /ModularStations/Buildables/BasePlatforms/Recipe_BasePlatformFreight.Recipe_BasePlatformFreight_C
+      - /ModularStations/Buildables/BasePlatforms/Recipe_BasePlatformFreight_Underfed.Recipe_BasePlatformFreight_Underfed_C
+    properties:
+      - path: mIngredients
+        value:
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/ModularFrameHeavy/Desc_ModularFrameHeavy.Desc_ModularFrameHeavy_C, Amount: 5 }
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C, Amount: 15 }
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C, Amount: 25 }
+          - { ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C, Amount: 15 }

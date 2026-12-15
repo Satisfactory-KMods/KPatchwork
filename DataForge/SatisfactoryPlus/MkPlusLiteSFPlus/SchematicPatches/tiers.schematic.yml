@@ -1,0 +1,63 @@
+# Fuel and geothermal require a second purchase. SF+ checks both orders on the server.
+type: schematic
+conditions:
+  hasMod: MkPlus
+  ifNotMatch: true
+schematics:
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T2/Schematic_SF+_T2_0.Schematic_SF+_T2_0_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/Smelter/Recipe_Smelter_Mk2.Recipe_Smelter_Mk2_C
+      - /MkPlusLite/Buildables/Constructor/Recipe_Constructor_Mk2.Recipe_Constructor_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T3/Schematic_SF+_T3_4.Schematic_SF+_T3_4_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/Assembler/Recipe_Assembler_Mk2.Recipe_Assembler_Mk2_C
+      - /MkPlusLite/Buildables/Foundry/Recipe_Foundry_Mk2.Recipe_Foundry_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/WaterPump/Recipe_WaterPump_Mk2.Recipe_WaterPump_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_1.Schematic_SF+_T5_1_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/GeneratorCoal/Recipe_GeneratorCoal_Mk2.Recipe_GeneratorCoal_Mk2_C
+      - /MkPlusLite/Buildables/PowerStorage/Recipe_PowerStorage_Mk2.Recipe_PowerStorage_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/Manufacturer/Recipe_Manufacturer_Mk2.Recipe_Manufacturer_Mk2_C
+      - /MkPlusLite/Buildables/Refinery/Recipe_Refinery_Mk2.Recipe_Refinery_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_1.Schematic_SF+_T6_1_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/OilPump/Recipe_OilPump_Mk2.Recipe_OilPump_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_5.Schematic_SF+_T6_5_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/Packager/Recipe_Packager_Mk2.Recipe_Packager_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_1.Schematic_SF+_T7_1_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/Blender/Recipe_Blender_Mk2.Recipe_Blender_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_3.Schematic_SF+_T7_3_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/FrackingExtractor/Recipe_FrackingExtractor_Mk2.Recipe_FrackingExtractor_Mk2_C
+      - /MkPlusLite/Buildables/FrackingSmasher/Recipe_FrackingSmasher_Mk2.Recipe_FrackingSmasher_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_3.Schematic_SF+_T8_3_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/GeneratorNuclear/Recipe_GeneratorNuclear_Mk2.Recipe_GeneratorNuclear_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_0.Schematic_SF+_T9_0_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/HadronCollider/Recipe_HadronCollider_Mk2.Recipe_HadronCollider_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_1.Schematic_SF+_T9_1_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/Converter/Recipe_Converter_Mk2.Recipe_Converter_Mk2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_2.Schematic_SF+_T9_2_C
+    register: false
+    recipes:
+      - /MkPlusLite/Buildables/QuantumEncoder/Recipe_QuantumEncoder_Mk2.Recipe_QuantumEncoder_Mk2_C

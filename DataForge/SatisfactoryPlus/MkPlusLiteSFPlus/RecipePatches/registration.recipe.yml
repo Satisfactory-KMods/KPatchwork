@@ -1,0 +1,45 @@
+# Register the classes previously discovered through the holder, without granting them.
+type: recipe
+recipes:
+  - class: /MkPlusLite/Buildables/Assembler/Recipe_Assembler_Mk2.Recipe_Assembler_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Blender/Recipe_Blender_Mk2.Recipe_Blender_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Constructor/Recipe_Constructor_Mk2.Recipe_Constructor_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Converter/Recipe_Converter_Mk2.Recipe_Converter_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Foundry/Recipe_Foundry_Mk2.Recipe_Foundry_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/FrackingExtractor/Recipe_FrackingExtractor_Mk2.Recipe_FrackingExtractor_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/FrackingSmasher/Recipe_FrackingSmasher_Mk2.Recipe_FrackingSmasher_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/GeneratorCoal/Recipe_GeneratorCoal_Mk2.Recipe_GeneratorCoal_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/GeneratorFuel/Recipe_GeneratorFuel_Mk2.Recipe_GeneratorFuel_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/GeneratorGeoThermal/Recipe_GeneratorGeoThermal_Mk2.Recipe_GeneratorGeoThermal_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/GeneratorNuclear/Recipe_GeneratorNuclear_Mk2.Recipe_GeneratorNuclear_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/HadronCollider/Recipe_HadronCollider_Mk2.Recipe_HadronCollider_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Manufacturer/Recipe_Manufacturer_Mk2.Recipe_Manufacturer_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/MinerMk4/Recipe_Miner_Mk4.Recipe_Miner_Mk4_C
+    register: true
+  - class: /MkPlusLite/Buildables/OilPump/Recipe_OilPump_Mk2.Recipe_OilPump_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Packager/Recipe_Packager_Mk2.Recipe_Packager_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/PowerStorage/Recipe_PowerStorage_Mk2.Recipe_PowerStorage_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/QuantumEncoder/Recipe_QuantumEncoder_Mk2.Recipe_QuantumEncoder_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Refinery/Recipe_Refinery_Mk2.Recipe_Refinery_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/Smelter/Recipe_Smelter_Mk2.Recipe_Smelter_Mk2_C
+    register: true
+  - class: /MkPlusLite/Buildables/WaterPump/Recipe_WaterPump_Mk2.Recipe_WaterPump_Mk2_C
+    register: true

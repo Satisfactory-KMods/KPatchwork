@@ -20,23 +20,3 @@ patches:
         op: append
         value:
           - KMods.Scanner.Extractor.Allowed
-  - ofClass: /Script/FactoryGame.FGBuildingDescriptor
-    matchAssets: false
-    where:
-      path: mBuildableClass
-      matches: /MkPlusSFPlus/Buildings/BioWaterExtractor/Build_BioWaterExtractor_SF+Mk2.Build_BioWaterExtractor_SF+Mk2_C
-    properties:
-      - path: mGameplayTags
-        op: append
-        value:
-          - KMods.Scanner.Extractor.Allowed
-  - ofClass: /Script/FactoryGame.FGBuildingDescriptor
-    matchAssets: false
-    where:
-      path: mBuildableClass
-      matches: /MkPlusSFPlus/Buildings/MiniExtractor/Build_AB_MiniExMk2.Build_AB_MiniExMk2_C
-    properties:
-      - path: mGameplayTags
-        op: append
-        value:
-          - KMods.Scanner.Extractor.Allowed

@@ -1,0 +1,8 @@
+type: cdo
+patches:
+  - target: /extremewpump/buildable/factory/desc_ewp.desc_ewp_C
+    properties:
+      - path: mGameplayTags
+        op: append
+        value:
+          - KMods.Scanner.Extractor.Allowed

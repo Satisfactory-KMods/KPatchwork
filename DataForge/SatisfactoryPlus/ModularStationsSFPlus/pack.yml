@@ -1,0 +1,17 @@
+ref: ModularStationsSFPlus
+name: Modular Stations SatisfactoryPlus Patch
+version: 1.0.0
+description: >-
+  Unlocks both Modular Stations offers in the AWESOME Shop with Monorail Train Technology.
+  Stations, platforms, gantries and walkways use SatisfactoryPlus building materials.
+  Keep Modular Stations installed and remove the standalone patch.
+contributer: Kyri123
+enabled: true
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - ModularStations
+  modVersion:
+    SatisfactoryPlus: ">=2026.4.826"
+    ModularStations: "^2.0.7"
+priority: 10000

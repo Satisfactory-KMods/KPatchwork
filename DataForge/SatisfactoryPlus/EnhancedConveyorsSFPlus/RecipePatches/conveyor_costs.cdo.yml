@@ -1,0 +1,104 @@
+# Keep this separate from the initial EC module defaults. Session reads defer the
+# whole document until a world exists. Always replace from unscaled ingredients
+# so a reload or late client update never multiplies an already scaled recipe.
+type: cdo
+conditions:
+  hasMod: EnhancedConveyorsSFPlus
+  ifNotMatch: true
+patches:
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorBeltMk1.Recipe_ConveyorBeltMk1_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronScrew/Desc_IronScrew.Desc_IronScrew_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk1.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronPlate/Desc_IronPlate.Desc_IronPlate_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk1.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorBeltMk2.Recipe_ConveyorBeltMk2_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk1.Desc_BeltDriveMk1_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk2.Cost})}'
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk2.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorBeltMk3.Recipe_ConveyorBeltMk3_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk2.Desc_BeltDriveMk2_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk3.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk3.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorBeltMk4.Recipe_ConveyorBeltMk4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk3.Desc_BeltDriveMk3_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk4.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk4.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorBeltMk5.Recipe_ConveyorBeltMk5_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk4.Desc_BeltDriveMk4_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk5.Cost})}'
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Screw/Desc_SteelBolt.Desc_SteelBolt_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:Multiply_IntInt(2, {class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk5.Cost})})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorBeltMk6.Recipe_ConveyorBeltMk6_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/FicsiteMesh/Desc_FicsiteMesh.Desc_FicsiteMesh_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk6.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/TimeCrystal/Desc_TimeCrystal.Desc_TimeCrystal_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.BeltMk6.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorLiftMk1.Recipe_ConveyorLiftMk1_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronScrew/Desc_IronScrew.Desc_IronScrew_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk1.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronPlate/Desc_IronPlate.Desc_IronPlate_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk1.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorLiftMk2.Recipe_ConveyorLiftMk2_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk1.Desc_BeltDriveMk1_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk2.Cost})}'
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk2.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorLiftMk3.Recipe_ConveyorLiftMk3_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk2.Desc_BeltDriveMk2_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk3.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk3.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorLiftMk4.Recipe_ConveyorLiftMk4_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk3.Desc_BeltDriveMk3_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk4.Cost})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk4.Cost})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorLiftMk5.Recipe_ConveyorLiftMk5_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Belt/Desc_BeltDriveMk4.Desc_BeltDriveMk4_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk5.Cost})}'
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Screw/Desc_SteelBolt.Desc_SteelBolt_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:Multiply_IntInt(2, {class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk5.Cost})})}'
+  - target: /Game/FactoryGame/Recipes/Buildings/Recipe_ConveyorLiftMk6.Recipe_ConveyorLiftMk6_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /Game/FactoryGame/Resource/Parts/FicsiteMesh/Desc_FicsiteMesh.Desc_FicsiteMesh_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:Multiply_IntInt(2, {class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk6.Cost})})}'
+          - ItemClass: /Game/FactoryGame/Resource/Parts/TimeCrystal/Desc_TimeCrystal.Desc_TimeCrystal_C
+            Amount: '{class:/Script/Engine.KismetMathLibrary:Multiply_IntInt(2, {class:/Script/Engine.KismetMathLibrary:FTrunc({session:EnhancedConveyors.LiftMk6.Cost})})}'

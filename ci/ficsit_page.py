@@ -86,6 +86,7 @@ class PackInfo:
     required_mods: tuple[str, ...]
     contents: tuple[ContentSummary, ...]
     enabled: bool
+    conditional: bool = False
 
 
 GraphqlRequester = Callable[[str, dict[str, object], str | None], dict[str, object]]
@@ -151,6 +152,32 @@ def _summarize_contents(pack_root: Path) -> tuple[ContentSummary, ...]:
     return tuple(sorted(summaries, key=lambda item: item.label.casefold()))
 
 
+def _required_mods(manifest: Mapping[str, object], context: str) -> tuple[str, ...]:
+    conditions = manifest.get("conditions", {})
+    groups = conditions if isinstance(conditions, list) else [conditions]
+    behavior = manifest.get("conditionBehaivor", manifest.get("conditionBehavior", "AND"))
+    if not isinstance(behavior, str) or behavior.upper() not in ("AND", "OR"):
+        raise ConfigurationError(f"{context} condition behavior must be AND or OR")
+
+    requirements = []
+    for index, group in enumerate(groups):
+        location = f"{context} conditions[{index}]"
+        if not isinstance(group, dict):
+            raise ConfigurationError(f"{location} must be a mapping")
+        negated = group.get("ifNotMatch", False)
+        if not isinstance(negated, bool):
+            raise ConfigurationError(f"{location}.ifNotMatch must be boolean")
+        value = group.get("hasMod", [])
+        mods = () if value == [] else _string_list(value, f"{location}.hasMod")
+        requirements.append(() if negated else mods)
+
+    # A mod is mandatory across alternatives only when every branch requires it.
+    ordered = dict.fromkeys(mod for group in requirements for mod in group)
+    if behavior.upper() == "OR":
+        return tuple(mod for mod in ordered if all(mod in group for group in requirements))
+    return tuple(ordered)
+
+
 def collect_packs(dataforge_root: Path) -> list[PackInfo]:
     """Load all pack manifests and derive current content summaries."""
     if not dataforge_root.is_dir():
@@ -164,15 +191,7 @@ def collect_packs(dataforge_root: Path) -> list[PackInfo]:
     for manifest in manifests:
         context = manifest.relative_to(dataforge_root).as_posix()
         data = _load_yaml_mapping(manifest, context)
-        conditions = data.get("conditions", {})
-        if not isinstance(conditions, dict):
-            raise ConfigurationError(f"{context} conditions must be a mapping")
-        required_mods_value = conditions.get("hasMod", [])
-        required_mods = (
-            ()
-            if required_mods_value == []
-            else _string_list(required_mods_value, f"{context} conditions.hasMod")
-        )
+        required_mods = _required_mods(data, context)
         contributors = _string_list(data.get("contributer"), f"{context} contributer")
         enabled = data.get("enabled", True)
         if not isinstance(enabled, bool):
@@ -187,6 +206,7 @@ def collect_packs(dataforge_root: Path) -> list[PackInfo]:
                 required_mods=required_mods,
                 contents=_summarize_contents(manifest.parent),
                 enabled=enabled,
+                conditional=bool(data.get("conditions")),
             )
         )
     return sorted(packs, key=lambda pack: (pack.name.casefold(), pack.ref.casefold()))
@@ -202,7 +222,9 @@ def _mod_link(mod_reference: str) -> str:
 
 
 def _render_pack(pack: PackInfo) -> str:
-    required_mods = " + ".join(_mod_link(mod) for mod in pack.required_mods) or "Always active"
+    required_mods = " + ".join(_mod_link(mod) for mod in pack.required_mods)
+    if not required_mods:
+        required_mods = "Depends on pack conditions" if pack.conditional else "Always active"
     contents = (
         " &middot; ".join(f"{summary.count} {_escape(summary.label)}" for summary in pack.contents)
         or "Manifest only"

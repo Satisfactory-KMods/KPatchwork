@@ -17,3 +17,8 @@ conditions:
     MkPlusLibs: "^1.3.10"
 # SF+ establishes the base machine values and subclass rules first.
 priority: 50
+preloadClasses:
+  - /MkPlusLite/Buildables/WaterPump/Build_WaterPump_Mk2.Build_WaterPump_Mk2_C
+  - /MkPlusLite/Buildables/OilPump/Build_OilPump_Mk2.Build_OilPump_Mk2_C
+  - /MkPlusLite/Buildables/FrackingExtractor/Build_FrackingExtractor_Mk2.Build_FrackingExtractor_Mk2_C
+  - /MkPlusLite/Buildables/GeneratorNuclear/Build_GeneratorNuclear_Mk2.Build_GeneratorNuclear_Mk2_C

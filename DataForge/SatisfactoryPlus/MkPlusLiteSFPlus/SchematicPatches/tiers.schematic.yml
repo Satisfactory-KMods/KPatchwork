@@ -1,4 +1,4 @@
-# Fuel and geothermal require a second purchase. SF+ checks both orders on the server.
+# Fuel and geothermal need a second purchase. See availability.eventrule.yml.
 type: schematic
 conditions:
   hasMod: MkPlus

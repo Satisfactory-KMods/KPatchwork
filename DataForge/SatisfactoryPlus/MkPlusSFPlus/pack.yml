@@ -16,3 +16,66 @@ conditions:
   - hasMod: MkPlusSFPlus
     ifNotMatch: true
 priority: 50
+classRedirects:
+  /MkPlusSFPlus/Buildings/Crusher/Build_CrusherMk2.Build_CrusherMk2_C: Build_CrusherMk2
+  /MkPlusSFPlus/Buildings/Crusher/Desc_CrusherMk2.Desc_CrusherMk2_C: Desc_CrusherMk2
+  /MkPlusSFPlus/Buildings/Crusher/Recipe_CrusherMk2.Recipe_CrusherMk2_C: Recipe_CrusherMk2
+  /MkPlusSFPlus/Buildings/Crusher/Holo_Crusher.Holo_Crusher_C: Holo_Crusher
+  /MkPlusSFPlus/Buildings/Crusher/Build_CrusherMk3.Build_CrusherMk3_C: Build_CrusherMk3
+  /MkPlusSFPlus/Buildings/Crusher/Desc_CrusherMk3.Desc_CrusherMk3_C: Desc_CrusherMk3
+  /MkPlusSFPlus/Buildings/Crusher/Recipe_CrusherMk3.Recipe_CrusherMk3_C: Recipe_CrusherMk3
+  /MkPlusSFPlus/Buildings/Sorter/Build_SorterMk2.Build_SorterMk2_C: Build_SorterMk2
+  /MkPlusSFPlus/Buildings/Sorter/Desc_SorterMk2.Desc_SorterMk2_C: Desc_SorterMk2
+  /MkPlusSFPlus/Buildings/Sorter/Recipe_SorterMk2.Recipe_SorterMk2_C: Recipe_SorterMk2
+  /MkPlusSFPlus/Buildings/Sorter/Holo_Sorter.Holo_Sorter_C: Holo_Sorter
+  /MkPlusSFPlus/Buildings/Sorter/Build_SorterMk3.Build_SorterMk3_C: Build_SorterMk3
+  /MkPlusSFPlus/Buildings/Sorter/Desc_SorterMk3.Desc_SorterMk3_C: Desc_SorterMk3
+  /MkPlusSFPlus/Buildings/Sorter/Recipe_SorterMk3.Recipe_SorterMk3_C: Recipe_SorterMk3
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Build_FlexibleBlastFurnaceSmelterMk2.Build_FlexibleBlastFurnaceSmelterMk2_C: Build_FlexibleBlastFurnaceSmelterMk2
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Desc_FlexibleBlastFurnaceSmelterMk2.Desc_FlexibleBlastFurnaceSmelterMk2_C: Desc_FlexibleBlastFurnaceSmelterMk2
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Recipe_FlexibleBlastFurnaceSmelterMk2.Recipe_FlexibleBlastFurnaceSmelterMk2_C: Recipe_FlexibleBlastFurnaceSmelterMk2
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Holo_FlexibleBlastFurnace.Holo_FlexibleBlastFurnace_C: Holo_FlexibleBlastFurnace
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Build_FlexibleBlastFurnaceSmelterMk3.Build_FlexibleBlastFurnaceSmelterMk3_C: Build_FlexibleBlastFurnaceSmelterMk3
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Desc_FlexibleBlastFurnaceSmelterMk3.Desc_FlexibleBlastFurnaceSmelterMk3_C: Desc_FlexibleBlastFurnaceSmelterMk3
+  /MkPlusSFPlus/Buildings/FlexibleBlastFurnace/Recipe_FlexibleBlastFurnaceSmelterMk3.Recipe_FlexibleBlastFurnaceSmelterMk3_C: Recipe_FlexibleBlastFurnaceSmelterMk3
+  /MkPlusSFPlus/Buildings/Reformer/Build_SoldiferAndCoolerMk2.Build_SoldiferAndCoolerMk2_C: Build_SoldiferAndCoolerMk2
+  /MkPlusSFPlus/Buildings/Reformer/Desc_SoldifierAndCoolerMk2.Desc_SoldifierAndCoolerMk2_C: Desc_SoldifierAndCoolerMk2
+  /MkPlusSFPlus/Buildings/Reformer/Recipe_SoldifierAndCoolerMk2.Recipe_SoldifierAndCoolerMk2_C: Recipe_SoldifierAndCoolerMk2
+  /MkPlusSFPlus/Buildings/Reformer/Holo_SoldifierAndCooler.Holo_SoldifierAndCooler_C: Holo_SoldifierAndCooler
+  /MkPlusSFPlus/Buildings/Reformer/Build_SoldiferAndCoolerMk3.Build_SoldiferAndCoolerMk3_C: Build_SoldiferAndCoolerMk3
+  /MkPlusSFPlus/Buildings/Reformer/Desc_SoldifierAndCoolerMk3.Desc_SoldifierAndCoolerMk3_C: Desc_SoldifierAndCoolerMk3
+  /MkPlusSFPlus/Buildings/Reformer/Recipe_SoldifierAndCoolerMk3.Recipe_SoldifierAndCoolerMk3_C: Recipe_SoldifierAndCoolerMk3
+  /MkPlusSFPlus/Buildings/ChemReactor/Build_ChemReactorMk2.Build_ChemReactorMk2_C: Build_ChemReactorMk2
+  /MkPlusSFPlus/Buildings/ChemReactor/Desc_ChemReactorMk2.Desc_ChemReactorMk2_C: Desc_ChemReactorMk2
+  /MkPlusSFPlus/Buildings/ChemReactor/Recipe_ChemReactorMk2.Recipe_ChemReactorMk2_C: Recipe_ChemReactorMk2
+  /MkPlusSFPlus/Buildings/ChemReactor/Holo_ChemReactor.Holo_ChemReactor_C: Holo_ChemReactor
+  /MkPlusSFPlus/Buildings/ChemReactor/Build_ChemReactorMk3.Build_ChemReactorMk3_C: Build_ChemReactorMk3
+  /MkPlusSFPlus/Buildings/ChemReactor/Desc_ChemReactorMk3.Desc_ChemReactorMk3_C: Desc_ChemReactorMk3
+  /MkPlusSFPlus/Buildings/ChemReactor/Recipe_ChemReactorMk3.Recipe_ChemReactorMk3_C: Recipe_ChemReactorMk3
+  /MkPlusSFPlus/Buildings/BioWaterExtractor/Build_BioWaterExtractor_SF+Mk2.Build_BioWaterExtractor_SF+Mk2_C: Build_BioWaterExtractor_SF_Mk2
+  /MkPlusSFPlus/Buildings/BioWaterExtractor/Desc_BioWaterExtractor_SF+Mk2.Desc_BioWaterExtractor_SF+Mk2_C: Desc_BioWaterExtractor_SF_Mk2
+  /MkPlusSFPlus/Buildings/BioWaterExtractor/Recipe_BioWaterExtractor_SF+Mk2.Recipe_BioWaterExtractor_SF+Mk2_C: Recipe_BioWaterExtractor_SF_Mk2
+  /MkPlusSFPlus/Buildings/BioWaterExtractor/Holo_BioWaterExtractor.Holo_BioWaterExtractor_C: Holo_BioWaterExtractor
+  /MkPlusSFPlus/Buildings/OreWasher/Build_OreWascherMk2.Build_OreWascherMk2_C: Build_OreWascherMk2
+  /MkPlusSFPlus/Buildings/OreWasher/Desc_OreWascherMk2.Desc_OreWascherMk2_C: Desc_OreWascherMk2
+  /MkPlusSFPlus/Buildings/OreWasher/Recipe_OreWascherMk2.Recipe_OreWascherMk2_C: Recipe_OreWascherMk2
+  /MkPlusSFPlus/Buildings/OreWasher/Holo_OreWascher.Holo_OreWascher_C: Holo_OreWascher
+  /MkPlusSFPlus/Buildings/OreWasher/Build_OreWascherMk3.Build_OreWascherMk3_C: Build_OreWascherMk3
+  /MkPlusSFPlus/Buildings/OreWasher/Desc_OreWascherMk3.Desc_OreWascherMk3_C: Desc_OreWascherMk3
+  /MkPlusSFPlus/Buildings/OreWasher/Recipe_OreWascherMk3.Recipe_OreWascherMk3_C: Recipe_OreWascherMk3
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Build_AB_FluidPackerMk2.Build_AB_FluidPackerMk2_C: Build_AB_FluidPackerMk2
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Desc_AB_FluidPackerMk2.Desc_AB_FluidPackerMk2_C: Desc_AB_FluidPackerMk2
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Recipe_AB_FluidPackerMk2.Recipe_AB_FluidPackerMk2_C: Recipe_AB_FluidPackerMk2
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Holo_AB_FluidPacker.Holo_AB_FluidPacker_C: Holo_AB_FluidPacker
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Build_AB_FluidPackerMk3.Build_AB_FluidPackerMk3_C: Build_AB_FluidPackerMk3
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Desc_AB_FluidPackerMk3.Desc_AB_FluidPackerMk3_C: Desc_AB_FluidPackerMk3
+  /MkPlusSFPlus/Buildings/AIFluidPacker/Recipe_AB_FluidPackerMk3.Recipe_AB_FluidPackerMk3_C: Recipe_AB_FluidPackerMk3
+  /MkPlusSFPlus/Buildings/MiniExtractor/Build_AB_MiniExMk2.Build_AB_MiniExMk2_C: Build_AB_MiniExMk2
+  /MkPlusSFPlus/Buildings/MiniExtractor/Desc_AB_MiniExMk2.Desc_AB_MiniExMk2_C: Desc_AB_MiniExMk2
+  /MkPlusSFPlus/Buildings/MiniExtractor/Recipe_AB_MiniExMk2.Recipe_AB_MiniExMk2_C: Recipe_AB_MiniExMk2
+  /MkPlusSFPlus/Buildings/MiniExtractor/Holo_AB_MiniEx.Holo_AB_MiniEx_C: Holo_AB_MiniEx
+classPatchExclusions:
+  /AB_FluidExtras/MiniExtractor/Build_AB_MiniEx.Build_AB_MiniEx_C:
+    - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_AB_MiniExMk2
+  /Script/FactoryGame.FGBuildableWaterPump:
+    - /KDataForge/Gen/MkPlusSFPlus.Gen_MkPlusSFPlus_Build_AB_MiniExMk2

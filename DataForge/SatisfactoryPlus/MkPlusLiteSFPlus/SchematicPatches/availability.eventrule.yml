@@ -1,0 +1,118 @@
+# Repair stale grants on load or reload. The two generators require both purchases in either order.
+type: eventrule
+conditions:
+  hasMod: MkPlus
+  ifNotMatch: true
+rules:
+  - id: Lite-2_0
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T2/Schematic_SF+_T2_0.Schematic_SF+_T2_0_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/Smelter/Recipe_Smelter_Mk2.Recipe_Smelter_Mk2_C
+      - reconcileRecipe: /MkPlusLite/Buildables/Constructor/Recipe_Constructor_Mk2.Recipe_Constructor_Mk2_C
+  - id: Lite-3_4
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T3/Schematic_SF+_T3_4.Schematic_SF+_T3_4_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/Assembler/Recipe_Assembler_Mk2.Recipe_Assembler_Mk2_C
+      - reconcileRecipe: /MkPlusLite/Buildables/Foundry/Recipe_Foundry_Mk2.Recipe_Foundry_Mk2_C
+  - id: Lite-5_0
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/WaterPump/Recipe_WaterPump_Mk2.Recipe_WaterPump_Mk2_C
+  - id: Lite-5_1
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_1.Schematic_SF+_T5_1_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/GeneratorCoal/Recipe_GeneratorCoal_Mk2.Recipe_GeneratorCoal_Mk2_C
+      - reconcileRecipe: /MkPlusLite/Buildables/PowerStorage/Recipe_PowerStorage_Mk2.Recipe_PowerStorage_Mk2_C
+  - id: Lite-5_2
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/Manufacturer/Recipe_Manufacturer_Mk2.Recipe_Manufacturer_Mk2_C
+      - reconcileRecipe: /MkPlusLite/Buildables/Refinery/Recipe_Refinery_Mk2.Recipe_Refinery_Mk2_C
+  - id: Lite-6_1
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_1.Schematic_SF+_T6_1_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/OilPump/Recipe_OilPump_Mk2.Recipe_OilPump_Mk2_C
+  - id: Lite-GeneratorFuel
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_4.Schematic_SF+_T6_4_C
+      - /SatisfactoryPlus/Content/SchematicManager/Alternative/Schematic_Alternate_FuelGenerator.Schematic_Alternate_FuelGenerator_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/GeneratorFuel/Recipe_GeneratorFuel_Mk2.Recipe_GeneratorFuel_Mk2_C
+  - id: Lite-GeneratorGeoThermal
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_4.Schematic_SF+_T6_4_C
+      - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Satmonium/Schematic_Trees_Satmonium_2_6_U6.Schematic_Trees_Satmonium_2_6_U6_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/GeneratorGeoThermal/Recipe_GeneratorGeoThermal_Mk2.Recipe_GeneratorGeoThermal_Mk2_C
+  - id: Lite-6_5
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_5.Schematic_SF+_T6_5_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/Packager/Recipe_Packager_Mk2.Recipe_Packager_Mk2_C
+  - id: Lite-7_1
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_1.Schematic_SF+_T7_1_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/Blender/Recipe_Blender_Mk2.Recipe_Blender_Mk2_C
+  - id: Lite-7_3
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_3.Schematic_SF+_T7_3_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/FrackingExtractor/Recipe_FrackingExtractor_Mk2.Recipe_FrackingExtractor_Mk2_C
+      - reconcileRecipe: /MkPlusLite/Buildables/FrackingSmasher/Recipe_FrackingSmasher_Mk2.Recipe_FrackingSmasher_Mk2_C
+  - id: Lite-8_3
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_3.Schematic_SF+_T8_3_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/GeneratorNuclear/Recipe_GeneratorNuclear_Mk2.Recipe_GeneratorNuclear_Mk2_C
+  - id: Lite-9_0
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_0.Schematic_SF+_T9_0_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/HadronCollider/Recipe_HadronCollider_Mk2.Recipe_HadronCollider_Mk2_C
+  - id: Lite-9_1
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_1.Schematic_SF+_T9_1_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/Converter/Recipe_Converter_Mk2.Recipe_Converter_Mk2_C
+  - id: Lite-9_2
+    event: worldReady
+    once: false
+    requiresSchematics:
+      - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_2.Schematic_SF+_T9_2_C
+    actions:
+      - reconcileRecipe: /MkPlusLite/Buildables/QuantumEncoder/Recipe_QuantumEncoder_Mk2.Recipe_QuantumEncoder_Mk2_C

@@ -1,0 +1,4 @@
+type: schematic
+schematics:
+  - class: /PriorityPipes/Schematic_PriorityPipes.Schematic_PriorityPipes_C
+    register: true

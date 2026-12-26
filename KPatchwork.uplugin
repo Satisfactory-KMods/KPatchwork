@@ -29,5 +29,5 @@
   ],
   "AcceptsAnyRemoteVersion": false,
   "GameVersion": ">=491125",
-  "GameFeatures": false
+  "GameFeature": false
 }

@@ -1,0 +1,88 @@
+type: cdo
+patches:
+  - target:
+      - /RSS/Buildable/WallSigns/Recipes/Recipe_RSS_1x7.Recipe_RSS_1x7_C
+      - /RSS/Buildable/WallSigns/Recipes/Holo/recipe_RSS_holoscreen_1x7.recipe_RSS_holoscreen_1x7_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Triangle.Recipe_RSS_Triangle_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Holoscreen_Triangle.Recipe_RSS_Holoscreen_Triangle_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Octagon.Recipe_RSS_Octagon_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Holoscreen_Octagon.Recipe_RSS_Holoscreen_Octagon_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_RoundFlat.Recipe_RSS_RoundFlat_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Holoscreen_RoundFlat.Recipe_RSS_Holoscreen_RoundFlat_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_1x1m_Drohnes.Recipe_RSS_1x1m_Drohnes_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_1x7_Drohnes.Recipe_RSS_1x7_Drohnes_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_8x4_Drohnes.Recipe_RSS_8x4_Drohnes_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_1x1_Drohnes_Holo.Recipe_RSS_1x1_Drohnes_Holo_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_1x2_Drohnes_Holo.Recipe_RSS_1x2_Drohnes_Holo_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_2x1_Drohnes_Holo.Recipe_RSS_2x1_Drohnes_Holo_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_7x1_Drohnes_Holo.Recipe_RSS_7x1_Drohnes_Holo_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_1x1m_Drohnes_Holo.Recipe_RSS_1x1m_Drohnes_Holo_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_1x7_Drohnes_Holo.Recipe_RSS_1x7_Drohnes_Holo_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_8x4_Drohnes_Holo.Recipe_RSS_8x4_Drohnes_Holo_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 3
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronRod/Desc_IronRod.Desc_IronRod_C
+            Amount: 4
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronScrew/Desc_IronScrew.Desc_IronScrew_C
+            Amount: 4
+  - target:
+      - /RSS/Buildable/Panel/Recipes/Recipe_RSS_Panel_Framed.Recipe_RSS_Panel_Framed_C
+      - /RSS/Buildable/Panel/Recipes/Recipe_RSS_Panel_Slim.Recipe_RSS_Panel_Slim_C
+      - /RSS/Buildable/Panel/Recipes/Recipe_RSS_Panel_Bare.Recipe_RSS_Panel_Bare_C
+      - /RSS/Buildable/Panel/Recipes/Recipe_RSS_Holoscreen_Panel.Recipe_RSS_Holoscreen_Panel_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_StationSign.Recipe_RSS_StationSign_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Holoscreen_StationSign.Recipe_RSS_Holoscreen_StationSign_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronRod/Desc_IronRod.Desc_IronRod_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/QuartzCrystal/Desc_QuartzCrystal.Desc_QuartzCrystal_C
+            Amount: 1
+  - target:
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Pylon.Recipe_RSS_Pylon_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Holoscreen_Pylon.Recipe_RSS_Holoscreen_Pylon_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 3
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronRod/Desc_IronRod.Desc_IronRod_C
+            Amount: 4
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronScrew/Desc_IronScrew.Desc_IronScrew_C
+            Amount: 4
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: 2
+  - target:
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_SignBridge.Recipe_RSS_SignBridge_C
+      - /RSS/Buildable/Shapes/Recipes/Recipe_RSS_Holoscreen_SignBridge.Recipe_RSS_Holoscreen_SignBridge_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronRod/Desc_IronRod.Desc_IronRod_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/QuartzCrystal/Desc_QuartzCrystal.Desc_QuartzCrystal_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/SteelPlate/Desc_SteelPlate.Desc_SteelPlate_C
+            Amount: 1
+  - target:
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_Free_Drohnes.Recipe_RSS_Free_Drohnes_C
+      - /RSS/Buildable/Drohnes/Recipes/Recipe_RSS_Free_Drohnes_Holo.Recipe_RSS_Free_Drohnes_Holo_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/IronRod/Desc_IronRod.Desc_IronRod_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/QuartzCrystal/Desc_QuartzCrystal.Desc_QuartzCrystal_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/Rotor/Desc_Rotor.Desc_Rotor_C
+            Amount: 1

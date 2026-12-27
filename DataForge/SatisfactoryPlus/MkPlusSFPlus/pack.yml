@@ -1,9 +1,9 @@
 ref: MkPlusSFPlus
 name: Industrial Evolution SatisfactoryPlus Patch
-version: 1.3.0
+version: 1.4.0
 description: >-
   Adds 16 upgraded machines to Industrial Evolution research in SatisfactoryPlus, extending extractor support, balancing
-  Converter and Quantum Encoder power use, and adapting milestones, research, storage, trains, and
+  Converter and Quantum Encoder power use, and adapting building costs, milestones, research, storage, trains, and
   advanced production unlocks to SatisfactoryPlus progression.
 contributer: OGBrosephStalin
 enabled: true
@@ -16,6 +16,9 @@ conditions:
   - hasMod: MkPlusSFPlus
     ifNotMatch: true
 priority: 50
+# building_costs.cdo.yml must find the subsystem defaults before a world spawns the subsystem.
+preloadClasses:
+  - /MkPlus/BP_MkPlusSubsystem.BP_MkPlusSubsystem_C
 classRedirects:
   /MkPlusSFPlus/Buildings/Crusher/Build_CrusherMk2.Build_CrusherMk2_C: Build_CrusherMk2
   /MkPlusSFPlus/Buildings/Crusher/Desc_CrusherMk2.Desc_CrusherMk2_C: Desc_CrusherMk2

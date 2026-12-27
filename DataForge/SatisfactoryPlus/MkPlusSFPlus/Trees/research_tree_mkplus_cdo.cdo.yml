@@ -1,6 +1,17 @@
+# Industrial Evolution requires vanilla Basic Steel Production (3-4) and the Overclocking slug research, both of
+# which SatisfactoryPlus replaces. Require the SatisfactoryPlus equivalents instead:
+# T3 "Basic Steel Production" and the "Slug Hatchery" research, which unlocks overclocking.
 type: cdo
 patches:
   - target: /MkPlus/Schematics/BPD_ResearchTree_MkPlus1.BPD_ResearchTree_MkPlus1_C
     properties:
       - path: mUnlockDependencies
-        op: clear
+        value:
+          - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+            properties:
+              - path: mSchematics
+                value:
+                  - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T3/Schematic_SF+_T3_4.Schematic_SF+_T3_4_C
+                  - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Slugs/Schematic_Trees_Slugs_3_1_NEW.Schematic_Trees_Slugs_3_1_NEW_C
+              - path: mRequireAllSchematicsToBePurchased
+                value: true

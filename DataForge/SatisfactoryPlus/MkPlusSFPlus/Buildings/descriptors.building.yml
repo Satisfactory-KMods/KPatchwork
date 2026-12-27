@@ -63,7 +63,7 @@ buildings:
       mSubCategories:
         - /KLib/Assets/Categorys/SubBuildingCat/BSC_FluidExtra.BSC_FluidExtra_C
       mGameplayTags:
-        $op: append_unique
+        $op: append
         value:
           - KMods.Scanner.Extractor.Allowed
   - id: Desc_OreWascherMk2
@@ -97,6 +97,6 @@ buildings:
       mSubCategories:
         - /KLib/Assets/Categorys/SubBuildingCat/BSC_FluidExtra.BSC_FluidExtra_C
       mGameplayTags:
-        $op: append_unique
+        $op: append
         value:
           - KMods.Scanner.Extractor.Allowed

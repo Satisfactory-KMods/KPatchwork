@@ -2,6 +2,11 @@ type: cdo
 patches:
   - target:
       - /RSS/Buildable/FoundationSigns/Recipes/Recipe_FoundationRss_8x8x1.Recipe_FoundationRss_8x8x1_C
+      - /RSS/Buildable/FoundationSigns/Recipes/Recipe_FoundationRss_8x8x2.Recipe_FoundationRss_8x8x2_C
+      - /RSS/Buildable/FoundationSigns/Recipes/Recipe_FoundationRss_8x8x4.Recipe_FoundationRss_8x8x4_C
+      - /RSS/Buildable/FoundationSigns/Recipes/Recipe_FoundationRss_8x4x1.Recipe_FoundationRss_8x4x1_C
+      - /RSS/Buildable/FoundationSigns/Recipes/Recipe_FoundationRss_8x4x2.Recipe_FoundationRss_8x4x2_C
+      - /RSS/Buildable/FoundationSigns/Recipes/Recipe_FoundationRss_8x4x4.Recipe_FoundationRss_8x4x4_C
     properties:
       - path: mIngredients
         value:

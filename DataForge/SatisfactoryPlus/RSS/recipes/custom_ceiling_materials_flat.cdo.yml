@@ -2,6 +2,7 @@ type: cdo
 patches:
   - target:
       - /RSS/Buildable/-Shared/Custom/CustomRecipe_RssCeilingMaterials_Flat.CustomRecipe_RssCeilingMaterials_Flat_C
+      - /RSS/Buildable/-Shared/Custom/CustomRecipe_RssCeilingMaterials_Industrial.CustomRecipe_RssCeilingMaterials_Industrial_C
     properties:
       - path: mIngredients
         value:

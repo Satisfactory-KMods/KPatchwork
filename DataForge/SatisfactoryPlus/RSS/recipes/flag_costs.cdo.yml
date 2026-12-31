@@ -1,0 +1,15 @@
+type: cdo
+patches:
+  - target:
+      - /RSS/Buildable/Flags/Recipe_RSS_Flag_Rect.Recipe_RSS_Flag_Rect_C
+      - /RSS/Buildable/Flags/Recipe_RSS_Flag_Banner.Recipe_RSS_Flag_Banner_C
+      - /RSS/Buildable/Flags/Recipe_RSS_Flag_Pennant.Recipe_RSS_Flag_Pennant_C
+      - /RSS/Buildable/Flags/Recipe_RSS_Flag_Swallowtail.Recipe_RSS_Flag_Swallowtail_C
+      - /RSS/Buildable/Flags/Recipe_RSS_Flag_Feather.Recipe_RSS_Flag_Feather_C
+    properties:
+      - path: mIngredients
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Sheets/Desc_IronSheet.Desc_IronSheet_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Fabric.Desc_Fabric_C
+            Amount: 1

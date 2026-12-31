@@ -302,7 +302,7 @@ jobs:
 
   release-github:
     name: Create GitHub release
-    needs: validate-package
+    needs: [validate-package, release-ficsit]
     if: needs.validate-package.outputs.release == 'true'
     runs-on: ubuntu-latest
     permissions:

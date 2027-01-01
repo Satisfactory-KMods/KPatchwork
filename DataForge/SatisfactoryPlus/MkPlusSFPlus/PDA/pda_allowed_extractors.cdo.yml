@@ -20,3 +20,13 @@ patches:
         op: append
         value:
           - KMods.Scanner.Extractor.Allowed
+  - ofClass: /Script/FactoryGame.FGBuildingDescriptor
+    matchAssets: false
+    where:
+      path: mBuildableClass
+      matches: /MkPlus/Buildables/OilPump/Build_OilPump_Mk2.Build_OilPump_Mk2_C
+    properties:
+      - path: mGameplayTags
+        op: append
+        value:
+          - KMods.Scanner.Extractor.Allowed

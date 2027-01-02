@@ -1,0 +1,7 @@
+type: schematic
+schematics:
+  - class: /PneumaticFrackingMachine/Schema_Mk1.Schema_Mk1_C
+    register: false
+    scannableResources:
+      - resource: /PneumaticFrackingMachine/Desc_AeratedOil.Desc_AeratedOil_C
+        nodeType: Node

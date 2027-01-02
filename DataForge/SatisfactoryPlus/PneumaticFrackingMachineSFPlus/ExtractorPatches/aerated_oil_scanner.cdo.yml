@@ -1,0 +1,6 @@
+type: cdo
+patches:
+  - target: /PneumaticFrackingMachine/Desc_AeratedOil.Desc_AeratedOil_C
+    properties:
+      mCompassTexture: /Game/FactoryGame/Resource/RawResources/CrudeOil/UI/LiquidOil_Pipe_256.LiquidOil_Pipe_256
+      mPingColor: {R: 0.0, G: 0.0, B: 0.0, A: 1.0}

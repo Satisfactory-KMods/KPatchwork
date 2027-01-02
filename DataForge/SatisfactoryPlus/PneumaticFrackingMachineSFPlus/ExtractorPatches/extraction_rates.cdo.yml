@@ -1,0 +1,32 @@
+# SF+ also targets subclasses of the vanilla Oil Pump. Restore the three
+# Pneumatic rates and their tooltips after the regular CDO patches have run.
+type: cdo
+afterItems: true
+patches:
+  - target: /PneumaticFrackingMachine/Build_PneuMk1.Build_PneuMk1_C
+    properties:
+      mItemsPerCycle: 4000
+      mDescription:
+        ns: PneumaticFrackingMachineSFPlus
+        key: PneumaticFrackingMk1.Description
+        source: >-
+          Extracts 240 m³/min of Aerated Crude Oil from a normal oil node at 100% clock speed.
+          Process it in a Refinery to get Crude Oil.
+  - target: /PneumaticFrackingMachine/Build_PneuMk2.Build_PneuMk2_C
+    properties:
+      mItemsPerCycle: 8000
+      mDescription:
+        ns: PneumaticFrackingMachineSFPlus
+        key: PneumaticFrackingMk2.Description
+        source: >-
+          Extracts 480 m³/min of Aerated Crude Oil from a normal oil node at 100% clock speed.
+          Process it in a Refinery to get Crude Oil.
+  - target: /PneumaticFrackingMachine/Build_PneuMk3.Build_PneuMk3_C
+    properties:
+      mItemsPerCycle: 16000
+      mDescription:
+        ns: PneumaticFrackingMachineSFPlus
+        key: PneumaticFrackingMk3.Description
+        source: >-
+          Extracts 960 m³/min of Aerated Crude Oil from a normal oil node at 100% clock speed.
+          Process it in a Refinery to get Crude Oil.
